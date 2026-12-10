@@ -41,6 +41,9 @@ export const currentUser = {
   role: 'learner',
 };
 
+/** Rubrique of the Karatou Kids space (young learners, 10–18). */
+export const KIDS_RUBRIQUE_ID = 'rubrique-kids';
+
 export const rubriques: Rubrique[] = [
   {
     id: 'rubrique-ai-data',
@@ -81,6 +84,18 @@ export const rubriques: Rubrique[] = [
     color: 'from-gold-500 to-orange-500',
     order: 4,
     status: 'draft',
+  },
+  {
+    // Espace jeunes (10–18 ans) : modules courts, à suivre avec un adulte.
+    // Le tableau de bord les regroupe dans une section « Karatou Kids ».
+    id: KIDS_RUBRIQUE_ID,
+    slug: 'karatou-kids',
+    name: 'Karatou Kids',
+    description: 'Leçons courtes pour les 10–18 ans : sécurité en ligne, IA et compétences pour apprendre.',
+    icon: '\u{1F9D2}',
+    color: 'from-emerald-600 to-cyan-500',
+    order: 5,
+    status: 'published',
   },
 ];
 
@@ -316,6 +331,56 @@ export const modules: LearningModule[] = [
       { id: 'og5', title: "Installer une IA open source sur votre téléphone, pour l'utiliser hors connexion", duration: '20 min', description: 'Un petit modèle open source sur le téléphone, téléchargé une fois, utilisable en mode avion.' },
       { id: 'og6', title: 'Installer une IA open source sur votre ordinateur avec LM Studio', duration: '20 min', description: 'Lire la taille d\'un modèle, vérifier sa mémoire vive, installer et tester un modèle avec LM Studio.' },
       { id: 'og7', title: 'Projet final : construire votre boîte à outils IA, en ligne et installée', duration: '15 min', description: 'Votre boîte à outils IA justifiée, avec un outil installé, pour obtenir le certificat.' },
+    ],
+  },
+  {
+    id: '9',
+    rubriqueId: KIDS_RUBRIQUE_ID,
+    slug: 'kids-securite-en-ligne',
+    title: 'En sécurité sur Internet',
+    subtitle: 'Protéger ses informations, dire non, vérifier avant de partager',
+    description: "Trois leçons pour les 10–14 ans : garder ses informations personnelles pour soi, réagir quand un inconnu écrit en ligne, et vérifier une information avant de la partager.",
+    emoji: '\u{1F6E1}\u{FE0F}',
+    color: 'from-emerald-600 to-teal-500',
+    lessons: 3,
+    duration: '30 min',
+    level: '10–14 ans',
+    enrolled: 0,
+    rating: 0,
+    progress: 0,
+    certified: false,
+    isFree: true,
+    order: 9,
+    status: 'published',
+    courses: [
+      { id: 'ks1', title: 'Mes informations personnelles, je les garde pour moi', duration: '10 min', description: 'Reconnaître une information personnelle, choisir une phrase de passe et réfléchir avant de publier une photo.' },
+      { id: 'ks2', title: 'Un inconnu me parle en ligne : je dis non, je bloque et j’en parle à un adulte', duration: '10 min', description: "Repérer les signaux d'alerte et appliquer les quatre gestes qui protègent." },
+      { id: 'ks3', title: 'Vrai ou faux ? Je vérifie avant de partager', duration: '10 min', description: 'Poser quatre questions avant de transférer un message, puis réviser tout le module.' },
+    ],
+  },
+  {
+    id: '10',
+    rubriqueId: KIDS_RUBRIQUE_ID,
+    slug: 'kids-ia-et-moi',
+    title: "L'IA et moi : apprendre avec l'IA, sans tricher",
+    subtitle: "Comprendre l'IA, s'en servir pour apprendre, garder les bons réflexes",
+    description: "Trois leçons pour les 13–18 ans : repérer l'IA autour de soi, lui demander d'expliquer une leçon plutôt que de faire ses devoirs, vérifier ses réponses et protéger ses données.",
+    emoji: '\u{1F4A1}',
+    color: 'from-cyan-600 to-blue-500',
+    lessons: 3,
+    duration: '30 min',
+    level: '13–18 ans',
+    enrolled: 0,
+    rating: 0,
+    progress: 0,
+    certified: false,
+    isFree: true,
+    order: 10,
+    status: 'published',
+    courses: [
+      { id: 'km1', title: 'L’IA est déjà dans mon téléphone', duration: '10 min', description: "Expliquer simplement ce qu'est l'IA et la repérer dans son téléphone." },
+      { id: 'km2', title: 'Demander à l’IA de m’expliquer une leçon, pas de faire mes devoirs', duration: '10 min', description: "Écrire une consigne RCTF pour comprendre une notion, sans tricher." },
+      { id: 'km3', title: 'L’IA peut se tromper : je vérifie et je protège mes données', duration: '10 min', description: 'Vérifier une réponse, protéger ses informations, puis réviser tout le module.' },
     ],
   },
 ];

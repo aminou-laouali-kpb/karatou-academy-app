@@ -130,6 +130,28 @@ const copy: Record<Language, Record<string, ModuleCopy>> = {
         og7: { title: 'Final project: build your AI toolkit, online and installed', description: 'Your justified AI toolkit, with one installed tool, to earn the certificate.' },
       },
     },
+    'kids-securite-en-ligne': {
+      title: 'Staying Safe Online',
+      subtitle: 'Protect your information, say no, check before you share',
+      description: 'Three lessons for ages 10–14: keep your personal information to yourself, react when a stranger writes to you online, and check information before sharing it.',
+      level: 'Ages 10–14',
+      courses: {
+        ks1: { title: 'My personal information: I keep it to myself', description: 'Recognize personal information, choose a passphrase and think before posting a photo.' },
+        ks2: { title: 'A stranger talks to me online: I say no, I block and I tell an adult', description: 'Spot the warning signs and use the four steps that keep you safe.' },
+        ks3: { title: 'True or false? I check before I share', description: 'Ask four questions before forwarding a message, then review the whole module.' },
+      },
+    },
+    'kids-ia-et-moi': {
+      title: 'AI and Me: Learning with AI, Without Cheating',
+      subtitle: 'Understand AI, use it to learn, keep good habits',
+      description: 'Three lessons for ages 13–18: spot AI around you, ask it to explain a lesson instead of doing your homework, check its answers and protect your data.',
+      level: 'Ages 13–18',
+      courses: {
+        km1: { title: 'AI is already in my phone', description: 'Explain simply what AI is and find it in your phone.' },
+        km2: { title: 'Asking AI to explain a lesson to me, not to do my homework', description: 'Write an RCTF prompt to understand a topic, without cheating.' },
+        km3: { title: 'AI can make mistakes: I check and I protect my data', description: 'Check an answer, protect your information, then review the whole module.' },
+      },
+    },
   },
   ha: {
     'intelligence-artificielle': {
@@ -246,6 +268,28 @@ const copy: Record<Language, Record<string, ModuleCopy>> = {
         og5: { title: 'Shigar da AI na open source a wayarku, don amfani ba tare da intanet ba', description: 'Karamin model na open source a waya, ana sauke shi sau daya, ana amfani da shi a mode avion.' },
         og6: { title: 'Sanya AI mai budadden tushe (open source) a kwamfutarku da LM Studio', description: 'Karanta girman model, duba RAM dinka, sannan ka girka kuma ka gwada model da LM Studio.' },
         og7: { title: 'Aikin karshe: ku gina akwatin kayan aikin AI naku, na kan layi da wanda aka girka', description: 'Akwatin kayan aikin AI naka tare da dalilan zabi, da kayan aiki daya da aka girka, don samun takardar shaida.' },
+      },
+    },
+    'kids-securite-en-ligne': {
+      title: 'Tsaro a Intanet',
+      subtitle: 'Kare bayananku, ku ce a’a, ku tabbatar kafin ku tura',
+      description: 'Darussa uku ga masu shekaru 10–14: rike bayananku na sirri, abin da za ku yi idan bako ya yi muku magana a intanet, da tabbatar da labari kafin ku tura shi.',
+      level: 'Shekaru 10–14',
+      courses: {
+        ks1: { title: 'Bayanan kaina na sirri, ina rike su a wurina', description: 'Gane bayanan sirri, zabar jimlar kalmar sirri, da tunani kafin a saka hoto.' },
+        ks2: { title: 'Wani bako yana yi mini magana a intanet: na ce a’a, na toshe shi, kuma na fada wa babba', description: 'Gane alamun hadari da amfani da matakai hudu da ke kare ku.' },
+        ks3: { title: 'Gaskiya ko karya? Ina tabbatarwa kafin in yada', description: 'Yin tambayoyi hudu kafin a tura sako, sannan a sake duba dukan darussan.' },
+      },
+    },
+    'kids-ia-et-moi': {
+      title: 'AI da Ni: Koyo da AI, Ba Tare da Magudi Ba',
+      subtitle: 'Fahimtar AI, amfani da ita don koyo, rike halaye masu kyau',
+      description: 'Darussa uku ga masu shekaru 13–18: gane AI a kewayenku, ku roke ta ta bayyana darasi maimakon ta yi muku aikin gida, ku duba amsoshinta kuma ku kare bayananku.',
+      level: 'Shekaru 13–18',
+      courses: {
+        km1: { title: 'AI tana cikin wayata tun tuni', description: 'Bayyana a saukake abin da AI take, da gano ta a wayarku.' },
+        km2: { title: 'Ina neman AI ya bayyana mini darasi, ba ya yi mini aikin gida ba', description: 'Rubuta umarnin RCTF don fahimtar wani darasi, ba tare da magudi ba.' },
+        km3: { title: 'AI na iya yin kuskure: ina tantancewa kuma ina kare bayanaina', description: 'Duba amsa, kare bayananku, sannan a sake duba dukan darussan.' },
       },
     },
   },
@@ -603,6 +647,13 @@ const authoredLessonLoaders: Record<string, () => Promise<LessonBundle>> = {
   'outils-ia-gratuits/og5': () => import('./lessons/outils-ia-gratuits/og5').then((m) => m.ogLesson5),
   'outils-ia-gratuits/og6': () => import('./lessons/outils-ia-gratuits/og6').then((m) => m.ogLesson6),
   'outils-ia-gratuits/og7': () => import('./lessons/outils-ia-gratuits/og7').then((m) => m.ogLesson7),
+  // Karatou Kids (10–18 ans)
+  'kids-securite-en-ligne/ks1': () => import('./lessons/kids-securite-en-ligne/ks1').then((m) => m.ksLesson1),
+  'kids-securite-en-ligne/ks2': () => import('./lessons/kids-securite-en-ligne/ks2').then((m) => m.ksLesson2),
+  'kids-securite-en-ligne/ks3': () => import('./lessons/kids-securite-en-ligne/ks3').then((m) => m.ksLesson3),
+  'kids-ia-et-moi/km1': () => import('./lessons/kids-ia-et-moi/km1').then((m) => m.kmLesson1),
+  'kids-ia-et-moi/km2': () => import('./lessons/kids-ia-et-moi/km2').then((m) => m.kmLesson2),
+  'kids-ia-et-moi/km3': () => import('./lessons/kids-ia-et-moi/km3').then((m) => m.kmLesson3),
 };
 
 // Lesson 1 of module 1 ships with the shell: it is the entry point of the

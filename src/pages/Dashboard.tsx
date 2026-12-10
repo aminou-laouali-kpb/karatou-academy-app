@@ -9,6 +9,7 @@ import { useAuth } from '../hooks/useAuth';
 import { useLearning } from '../hooks/useLearning';
 import { useLanguage } from '../hooks/useLanguage';
 import { localizeModules } from '../data/localizedContent';
+import { KIDS_RUBRIQUE_ID } from '../data/mockData';
 import { fetchLearnerHome, levelProgressPercent, LearnerHome } from '../services/gamificationRepository';
 import { BookOpen, CheckCircle2, GraduationCap, Flame, ArrowRight, ShieldCheck } from 'lucide-react';
 
@@ -235,11 +236,32 @@ export function Dashboard() {
         <section>
           <h2 className="font-heading text-h3 text-gray-900 mb-4">{t('availableModules')}</h2>
           <div className="grid md:grid-cols-3 gap-6">
-            {modulesWithProgress.map((m) => (
-              <ModuleCard key={m.id} module={m} />
-            ))}
+            {modulesWithProgress
+              .filter((m) => m.rubriqueId !== KIDS_RUBRIQUE_ID)
+              .map((m) => (
+                <ModuleCard key={m.id} module={m} />
+              ))}
           </div>
         </section>
+
+        {/* Karatou Kids: the young learners' space (10–18), shown apart from the adult catalogue */}
+        {modulesWithProgress.some((m) => m.rubriqueId === KIDS_RUBRIQUE_ID) && (
+          <section className="mt-10" aria-labelledby="kids-heading">
+            <div className="rounded-2xl bg-gradient-to-br from-emerald-50 to-cyan-50 border border-emerald-100 p-5 sm:p-6 mb-4">
+              <h2 id="kids-heading" className="font-heading text-h3 text-gray-900 flex items-center gap-2">
+                <span aria-hidden="true">{'\u{1F9D2}'}</span> {t('kidsSectionTitle')}
+              </h2>
+              <p className="text-body-sm text-gray-600 mt-1 max-w-3xl">{t('kidsSectionSubtitle')}</p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6">
+              {modulesWithProgress
+                .filter((m) => m.rubriqueId === KIDS_RUBRIQUE_ID)
+                .map((m) => (
+                  <ModuleCard key={m.id} module={m} />
+                ))}
+            </div>
+          </section>
+        )}
       </main>
     </div>
   );
