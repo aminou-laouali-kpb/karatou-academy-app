@@ -57,9 +57,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "Sur une reprise intégrale et à l'identique de la conversation de lundi." },
         { key: 'D', text: 'Sur une reprise valable sept jours, puis effacée.' },
       ],
-      answer: 'B',
-      explanation:
-        "La mémoire entre conversations est activée par défaut sur les comptes personnels : le contexte de lundi peut donc revenir. Mais elle retient ce qu'elle juge utile, pas ce que vous auriez choisi — et elle est désactivable. Pour un contexte qui doit être là à chaque fois, c'est le Project qui fait foi.",
     },
     {
       question: "Vous êtes en déplacement, sans réseau, et vous voulez faire relire un texte. Que pouvez-vous faire ?",
@@ -69,9 +66,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "Utiliser l'application bureau, qui garde une version locale." },
         { key: 'D', text: 'Envoyer la demande par SMS.' },
       ],
-      answer: 'B',
-      explanation:
-        "Site, application mobile et application bureau mènent au même service et exigent tous une connexion. Anticiper ce point fait partie de l'organisation du travail sur le terrain.",
     },
     {
       question: "« Rédige un compte rendu de la réunion d'hier. » Quel ingrédient manque le plus cruellement ?",
@@ -81,9 +75,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "L'exemple : il faut coller un compte rendu précédent." },
         { key: 'D', text: 'La tâche : le verbe est trop vague.' },
       ],
-      answer: 'A',
-      explanation:
-        "Format et exemple amélioreraient le résultat, mais ici l'obstacle est premier : la matière est absente. Sans vos notes, il ne peut qu'inventer une réunion plausible. Le contexte est l'ingrédient le plus souvent oublié.",
     },
     {
       question: "Quelle relance rapporte le plus, et à quel moment l'employer ?",
@@ -93,9 +84,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: '« Fais mieux », après la réponse.' },
         { key: 'D', text: '« Sois plus professionnel », avant la rédaction.' },
       ],
-      answer: 'B',
-      explanation:
-        "Elle renverse l'échange et fait apparaître les trous de votre consigne avant qu'ils ne produisent un texte à refaire. « Es-tu sûr ? » ne vaut rien, et « fais mieux » ou « sois plus professionnel » ne disent pas ce qu'il faut changer.",
     },
     {
       question: "Vous avez fait résumer un rapport de quarante pages. Pourquoi exiger que chaque point cite sa phrase d'origine ?",
@@ -105,9 +93,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "Parce que la citation empêche toute erreur de lecture." },
         { key: 'D', text: 'Pour respecter le droit d’auteur du rapport.' },
       ],
-      answer: 'B',
-      explanation:
-        "La citation ne supprime pas l'erreur, elle la rend contrôlable en quelques minutes. C'est la différence entre une vérification que vous ferez réellement et une que vous remettrez à plus tard.",
     },
     {
       question: "Vous devez faire traiter un document qui existe à la fois en PDF et en version papier. Que déposez-vous ?",
@@ -117,9 +102,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: 'Les deux, pour que la lecture soit recoupée.' },
         { key: 'D', text: "Peu importe : le résultat est identique." },
       ],
-      answer: 'B',
-      explanation:
-        "La photo est la solution pour ce qui n'existe que sur papier, pas un équivalent. Quand Claude n'arrive à lire qu'une partie de l'image, il comble les passages manquants au lieu de vous signaler qu'il n'a pas pu les lire.",
     },
     {
       question: "Un collègue vous demande de produire un avis technique dans un domaine que vous ne connaissez pas. Que dit la grille du chapitre 4 ?",
@@ -129,9 +111,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: 'Il faut simplement demander trois versions et choisir la meilleure.' },
         { key: 'D', text: "Il faut le faire, mais en prévenant que le texte vient d'une IA." },
       ],
-      answer: 'B',
-      explanation:
-        "Les deux critères doivent être réunis : que la tâche prenne du temps sans mobiliser votre expertise, et que vous soyez capable de juger le résultat. Ici le second manque — ce n'est pas du temps gagné, c'est du risque acheté.",
     },
     {
       question: "Vous simplifiez une circulaire administrative pour des parents d'élèves. Qu'est-ce qui doit impérativement figurer dans la consigne ?",
@@ -141,9 +120,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: 'Une demande de ton chaleureux.' },
         { key: 'D', text: 'La mention du public visé, qui suffit.' },
       ],
-      answer: 'B',
-      explanation:
-        "C'est en simplifiant qu'on perd les informations qui engagent. Une échéance ou un montant qui disparaît dans la reformulation transforme un message clair en message faux.",
     },
     {
       question: "Sur laquelle de ces demandes le risque d'erreur est-il le plus élevé ?",
@@ -153,9 +129,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "Donner le barème en vigueur d'une taxe locale entrée en application le mois dernier." },
         { key: 'D', text: 'Traduire en anglais un mail que vous avez écrit.' },
       ],
-      answer: 'C',
-      explanation:
-        "Précis, récent et local : les trois facteurs de risque sont réunis. Les trois autres demandes portent sur une matière que vous fournissez ou sur une forme que vous jugez vous-même.",
     },
     {
       question: "Vous voulez faire analyser un cas concernant « le seul agent agricole de tel village ». Est-ce acceptable ?",
@@ -165,9 +138,6 @@ const lessonCl6Fr: LessonContent = {
         { key: 'C', text: "Oui, à condition de le déposer dans un Project." },
         { key: 'D', text: "Oui, si la personne ne l'apprend jamais." },
       ],
-      answer: 'B',
-      explanation:
-        "C'est une donnée identifiante indirecte : le recoupement suffit. L'anonymisation prend quelques secondes et donne exactement le même travail. Un Project ne protège rien — on y dépose une fois, puis on oublie ce qui s'y trouve.",
     },
   ],
   reflection:
@@ -242,9 +212,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: "A full, identical replay of Monday's conversation." },
         { key: 'D', text: 'A carry-over valid for seven days, then erased.' },
       ],
-      answer: 'B',
-      explanation:
-        'Memory across conversations is on by default on personal accounts, so Monday\'s context can come back. But it keeps what it judges useful, not what you would have chosen — and it can be switched off. For context that must be there every time, the Project is what counts.',
     },
     {
       question: 'You are travelling with no network and want a text reviewed. What can you do?',
@@ -254,9 +221,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Use the desktop app, which keeps a local copy.' },
         { key: 'D', text: 'Send the request by SMS.' },
       ],
-      answer: 'B',
-      explanation:
-        'Website, mobile app and desktop app reach the same service and all require a connection. Anticipating this is part of organizing field work.',
     },
     {
       question: '"Write minutes for yesterday\'s meeting." Which ingredient is most critically missing?',
@@ -266,9 +230,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Example: previous minutes should be pasted.' },
         { key: 'D', text: 'Task: the verb is too vague.' },
       ],
-      answer: 'A',
-      explanation:
-        'Format and example would improve the result, but the obstacle here comes first: the raw material is absent. Without your notes it can only invent a plausible meeting.',
     },
     {
       question: 'Which follow-up pays off most, and when should it be used?',
@@ -278,9 +239,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: '"Do better", after the answer.' },
         { key: 'D', text: '"Be more professional", before drafting.' },
       ],
-      answer: 'B',
-      explanation:
-        'It flips the exchange and exposes the holes in your instruction before they produce a text to redo. "Are you sure?" is worth nothing, and the other two do not say what to change.',
     },
     {
       question: 'You had a forty-page report summarized. Why require each point to quote its source sentence?',
@@ -290,9 +248,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Because quoting prevents any misreading.' },
         { key: 'D', text: "To respect the report's copyright." },
       ],
-      answer: 'B',
-      explanation:
-        'Quoting does not remove the error, it makes it checkable in minutes. That is the difference between a check you will actually do and one you will postpone.',
     },
     {
       question: 'A document exists both as a PDF and on paper. Which do you upload?',
@@ -302,9 +257,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Both, so the reading is cross-checked.' },
         { key: 'D', text: 'It makes no difference.' },
       ],
-      answer: 'B',
-      explanation:
-        'The photo is for what exists only on paper, not an equivalent. When image reading partly fails, gaps get filled instead of flagged.',
     },
     {
       question: 'A colleague asks you for a technical opinion in a field you do not know. What does chapter 4\'s grid say?',
@@ -314,9 +266,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Just ask for three versions and pick the best.' },
         { key: 'D', text: 'Do it, but say the text came from an AI.' },
       ],
-      answer: 'B',
-      explanation:
-        'Both criteria must hold: the task takes time without using your expertise, and you can judge the result. The second is missing — that is not time saved, it is risk bought.',
     },
     {
       question: 'You are simplifying an administrative circular for parents. What must the instruction include?',
@@ -326,9 +275,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'A request for a warm tone.' },
         { key: 'D', text: 'The target audience, which is enough on its own.' },
       ],
-      answer: 'B',
-      explanation:
-        'Simplifying is precisely when binding information gets lost. A deadline or amount that disappears turns a clear message into a false one.',
     },
     {
       question: 'On which request is the risk of error highest?',
@@ -338,9 +284,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Giving the current rate of a local tax introduced last month.' },
         { key: 'D', text: 'Translating into English an email you wrote.' },
       ],
-      answer: 'C',
-      explanation:
-        'Precise, recent and local: all three risk factors at once. The other three rest on material you supply or on a form you judge yourself.',
     },
     {
       question: 'You want a case analysed about "the only agricultural officer in such-and-such village". Is that acceptable?',
@@ -350,9 +293,6 @@ const lessonCl6En: LessonContent = {
         { key: 'C', text: 'Yes, provided it goes into a Project.' },
         { key: 'D', text: 'Yes, if the person never finds out.' },
       ],
-      answer: 'B',
-      explanation:
-        'This is an indirect identifier: cross-referencing is enough. Anonymizing takes seconds and gives exactly the same work. A Project protects nothing — you upload once, then forget.',
     },
   ],
   reflection:
@@ -412,9 +352,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'A kan maimaita tattaunawar Litinin gaba daya kamar yadda take.' },
         { key: 'D', text: 'A kan riko na kwana bakwai sannan a share.' },
       ],
-      answer: 'B',
-      explanation:
-        'An kunna tunani tsakanin tattaunawa tun asali a asusun mutum, don haka mahallin Litinin na iya dawowa. Amma yana rike abin da ya ga ya dace, ba abin da kai za ka zaba ba — kuma ana iya kashe shi. Ga mahallin da dole ya kasance kowane lokaci, Project shi ne abin dogaro.',
     },
     {
       question: 'Kana tafiya babu hanyar sadarwa kana son a duba rubutunka. Me za ka iya yi?',
@@ -424,9 +361,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Yi amfani da manhajar kwamfuta, tana rike da kwafi na gida.' },
         { key: 'D', text: 'Aika bukatar ta SMS.' },
       ],
-      answer: 'B',
-      explanation:
-        'Shafi, manhajar waya da manhajar kwamfuta suna kaiwa ga sabis daya kuma duk suna bukatar intanet. Yin tsammanin wannan wani bangare ne na tsara aikin fili.',
     },
     {
       question: '“Rubuta takaitaccen rahoton taron jiya.” Wane sinadari ne ya fi rasawa?',
@@ -436,9 +370,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Misali: sai a manna rahoton da ya gabata.' },
         { key: 'D', text: 'Aiki: kalmar aikin ta yi rashin tabbas.' },
       ],
-      answer: 'A',
-      explanation:
-        'Tsari da misali za su inganta sakamako, amma cikas na farko shi ne: babu kayan aiki. Ba tare da rubutunka ba, sai ya kirkiro taro mai kyan gani.',
     },
     {
       question: 'Wace sake tambaya ce ta fi riba, kuma yaushe za a yi amfani da ita?',
@@ -448,9 +379,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: '“Ka yi mafi kyau”, bayan amsar.' },
         { key: 'D', text: '“Ka zama mai sana’a”, kafin rubutu.' },
       ],
-      answer: 'B',
-      explanation:
-        'Tana juya musaya tana fitar da gurbin umarninka kafin su samar da rubutun da za a sake yi. “Ka tabbata?” ba ta da daraja, sauran biyu ba sa fadin abin da za a sauya.',
     },
     {
       question: 'Ka sa a takaita rahoto na shafuka arba’in. Me ya sa za ka nemi kowane maki ya kawo jimlarsa ta asali?',
@@ -460,9 +388,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Domin kawo tushe yana hana kuskuren karatu.' },
         { key: 'D', text: 'Don girmama hakkin mallakar rahoton.' },
       ],
-      answer: 'B',
-      explanation:
-        'Kawo tushe ba ya cire kuskure, yana sa a iya duba shi cikin mintuna. Wannan shi ne bambanci tsakanin tantancewar da za ka yi da wadda za ka jinkirta.',
     },
     {
       question: 'Takarda tana nan a matsayin PDF da kuma a takarda ta hannu. Wace za ka aika?',
@@ -472,9 +397,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Duka biyu, don a kwatanta karatun.' },
         { key: 'D', text: 'Babu bambanci.' },
       ],
-      answer: 'B',
-      explanation:
-        'Hoto na abin da ke kan takarda kadai ne, ba daidai da PDF ba. Idan karatun hoto ya gaza a wani sashe, ana cike gurbin maimakon sanarwa.',
     },
     {
       question: 'Abokin aiki ya nemi ka ba da ra’ayi na fasaha a fannin da ba ka sani ba. Me mizanin darasi na 4 ke cewa?',
@@ -484,9 +406,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Sai kawai ka nemi sigogi uku ka zabi mafi kyau.' },
         { key: 'D', text: 'Ka yi shi, amma ka sanar da cewa rubutun daga AI ya fito.' },
       ],
-      answer: 'B',
-      explanation:
-        'Mizani biyu sai sun hadu: aikin ya dauki lokaci ba tare da kwarewarka ba, kuma kana iya hukunta sakamakon. Na biyu ya rasa — wannan ba lokaci ne aka tanada ba, hadari ne aka saya.',
     },
     {
       question: 'Kana saukaka wasikar hukuma ga iyayen dalibai. Me dole ya kasance a cikin umarnin?',
@@ -496,9 +415,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Neman salo mai dumi.' },
         { key: 'D', text: 'Ambaton masu sauraro, wanda ya isa.' },
       ],
-      answer: 'B',
-      explanation:
-        'A lokacin saukakawa ne ake rasa bayanan da ke daure. Wa’adi ko adadin da ya bace yana mai da sako bayyananne ya zama na karya.',
     },
     {
       question: 'A kan wace bukata hadarin kuskure ya fi girma?',
@@ -508,9 +424,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Bayar da jadawalin harajin gida da aka fara amfani da shi wata da ya gabata.' },
         { key: 'D', text: 'Fassara zuwa turanci sakon da ka rubuta.' },
       ],
-      answer: 'C',
-      explanation:
-        'Madaidaici, sabo kuma na gida: abubuwa uku na hadari sun hadu. Sauran ukun sun dogara kan kayan da ka bayar ko siffar da kai kanka ke hukuntawa.',
     },
     {
       question: 'Kana son a yi nazari kan “ma’aikacin noma daya tilo na kauyen kaza”. Ya halatta?',
@@ -520,9 +433,6 @@ const lessonCl6Ha: LessonContent = {
         { key: 'C', text: 'Eh, muddin an sanya shi a cikin Project.' },
         { key: 'D', text: 'Eh, idan mutumin bai taba sani ba.' },
       ],
-      answer: 'B',
-      explanation:
-        'Shaida ce ta kaikaice: hadewa ya isa. Cire sunaye yana daukar dakiku kuma yana bayar da aiki iri daya. Project ba ya kare komai — kana aika sau daya sannan ka manta.',
     },
   ],
   reflection:

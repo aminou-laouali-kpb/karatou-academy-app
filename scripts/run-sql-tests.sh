@@ -62,7 +62,7 @@ for file in "$root"/supabase/migrations/*_b2_*.sql; do
 done
 echo "Migrations B2 rejouables."
 
-for test in verify-gamification.sql verify-certificate-fixes.sql verify-cross-org-rls.sql; do
+for test in verify-gamification.sql verify-certificate-fixes.sql verify-cross-org-rls.sql verify-final-assessments.sql; do
   echo "== $test"
   if ! out="$(psql -d "$db" -v ON_ERROR_STOP=1 -q -f "$root/scripts/$test" 2>&1)"; then
     echo "$out" | tail -5 >&2

@@ -1,8 +1,13 @@
 export interface QuizQuestion {
   question: string;
   options: { key: string; text: string }[];
-  answer: string;
-  explanation: string;
+  /**
+   * Correct option key. Absent from final assessments: their keys and
+   * explanations stay on the server (supabase/final-assessments.json,
+   * karatou_submit_final_assessment), which grades the whole quiz at once.
+   */
+  answer?: string;
+  explanation?: string;
 }
 
 export interface GlossaryItem {

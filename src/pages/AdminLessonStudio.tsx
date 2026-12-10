@@ -28,6 +28,7 @@ import { loadAuthoredLesson } from '../data/localizedContent';
 import { Language } from '../data/translations';
 import {
   fetchLessonBundle,
+  fillFinalQuizKeys,
   generateLessonDraft,
   saveLessonBundle,
 } from '../services/lessonContentRepository';
@@ -107,7 +108,19 @@ export function AdminLessonStudio() {
         if (content) merged[lang] = content;
       });
 
-      if (active) setStored({ key: lessonKey, bundle: merged });
+      // Final assessments: answers and explanations live on the server only.
+      let withKeys = merged;
+      if (isSupabase) {
+        try {
+          withKeys = await fillFinalQuizKeys(course.id, merged);
+        } catch (error) {
+          if (active) {
+            setNotice({ tone: 'error', message: error instanceof Error ? error.message : 'error' });
+          }
+        }
+      }
+
+      if (active) setStored({ key: lessonKey, bundle: withKeys });
     };
 
     void load();

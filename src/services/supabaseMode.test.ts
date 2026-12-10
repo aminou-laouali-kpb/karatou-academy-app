@@ -12,7 +12,7 @@ vi.mock('../lib/supabaseClient', () => ({
 }));
 vi.mock('../lib/demoMode', () => ({ isDemoEnabled: false, parseDemoFlag: () => null }));
 
-import { revokeCertificateRecord, submitQuizRecord } from './learningRepository';
+import { revokeCertificateRecord, submitFinalAssessmentRecord, submitQuizRecord } from './learningRepository';
 import { createScholarshipRecord, loadEnterpriseSnapshot, saveEnterpriseMemberRecord } from './enterpriseRepository';
 import { verifyAttestation } from './attestationVerify';
 
@@ -42,6 +42,26 @@ describe('Supabase mode: learner progress', () => {
       input_lang: 'ha',
       input_answers: ['B', 'C', 'A', 'D', 'A'],
       input_completed_at: '2026-11-20T08:00:00.000Z',
+    });
+  });
+
+  it('sends a final assessment whole to the server, which alone holds its key', async () => {
+    state.fake = createFakeSupabase({
+      rpc: { karatou_submit_final_assessment: { data: [{ status: 'failed', correct: 3, total: 9, results: null, explanations: null }] } },
+    });
+    const result = await submitFinalAssessmentRecord({
+      moduleSlug: 'intelligence-artificielle',
+      courseId: 'c8',
+      lang: 'fr',
+      answers: ['A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A'],
+    });
+    expect(result).toEqual({ status: 'failed', correct: 3, total: 9, results: null, explanations: null });
+    expect(state.fake!.calls.some((call) => call.kind === 'from')).toBe(false);
+    expect(state.fake!.calls[0].steps[0].args[0]).toEqual({
+      input_module_slug: 'intelligence-artificielle',
+      input_course_id: 'c8',
+      input_lang: 'fr',
+      input_answers: ['A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A'],
     });
   });
 

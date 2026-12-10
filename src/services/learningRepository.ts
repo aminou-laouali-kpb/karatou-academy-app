@@ -157,6 +157,46 @@ export async function submitQuizRecord(submission: QuizSubmission): Promise<{
   return row;
 }
 
+export interface FinalAssessmentResult {
+  status: QuizSubmissionStatus;
+  correct: number;
+  total: number;
+  /** Per question, only once passed (a failed attempt only learns its score). */
+  results: boolean[] | null;
+  /** Explanations in the submitted language, only once passed. */
+  explanations: string[] | null;
+}
+
+/**
+ * Final assessments ship without their answer key: the server grades the
+ * whole quiz at once (karatou_submit_final_assessment, 10 attempts per day)
+ * and records the completion itself when it is passed. Online only.
+ */
+export async function submitFinalAssessmentRecord(submission: {
+  moduleSlug: string;
+  courseId: string;
+  lang: string;
+  answers: string[];
+}): Promise<FinalAssessmentResult> {
+  const { data, error } = await requireClient().rpc('karatou_submit_final_assessment', {
+    input_module_slug: submission.moduleSlug,
+    input_course_id: submission.courseId,
+    input_lang: submission.lang,
+    input_answers: submission.answers,
+  });
+
+  if (error) throw error;
+  const row = (Array.isArray(data) ? data[0] : data) as FinalAssessmentResult | undefined;
+  if (!row) throw new Error('empty assessment result');
+  return {
+    status: row.status,
+    correct: row.correct,
+    total: row.total,
+    results: row.results ?? null,
+    explanations: row.explanations ?? null,
+  };
+}
+
 /** Platform admins only (checked by the server). */
 export async function revokeCertificateRecord(uid: string): Promise<void> {
   if (!isSupabaseConfigured) return;

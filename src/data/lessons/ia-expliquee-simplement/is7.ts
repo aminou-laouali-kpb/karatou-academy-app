@@ -56,9 +56,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Trois" },
           { "key": "C", "text": "Cinq" },
           { "key": "D", "text": "Dix" }
-        ],
-        "answer": "C",
-        "explanation": "La fiche projet compte cinq parties : problème, consignes, résultat, vérification, bilan. Elles tiennent sur une seule page, en phrases simples. Moins de parties laisserait des trous dans la démarche ; dix alourdiraient la fiche sans rien apporter."
+        ]
       },
       {
         "question": "Laquelle de ces parties appartient à la fiche projet ?",
@@ -67,9 +65,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Votre photo" },
           { "key": "C", "text": "Le nom de vos clients" },
           { "key": "D", "text": "Un texte de dix pages" }
-        ],
-        "answer": "A",
-        "explanation": "La vérification fait partie de la fiche : vous dites ce que vous avez contrôlé et auprès de qui, comme le réflexe « vérifier » de la Leçon 6. Votre photo n’apporte rien, le nom de vos clients est une donnée personnelle à ne jamais écrire, et la fiche tient sur une page, pas sur dix."
+        ]
       },
       {
         "question": "Quel projet respecte les critères ?",
@@ -78,9 +74,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Une liste d’outils IA" },
           { "key": "C", "text": "Une capture d’écran sans explication" },
           { "key": "D", "text": "Un problème précis, une consigne, une relance, une vérification et un bilan" }
-        ],
-        "answer": "D",
-        "explanation": "Le projet D coche les cinq critères : un problème précis, une consigne complète avec relance, une vérification et un bilan. Le plan d’affaires livré tel quel, la liste d’outils ou la capture sans explication montrent seulement ce que la machine a produit, pas votre démarche : c’est l’erreur de Souleymane."
+        ]
       },
       {
         "question": "Que faut-il éviter absolument dans le projet ?",
@@ -89,9 +83,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Les données personnelles, comme des noms ou des numéros" },
           { "key": "C", "text": "Le bilan" },
           { "key": "D", "text": "Les consignes" }
-        ],
-        "answer": "B",
-        "explanation": "Les données personnelles — noms, numéros de téléphone, mots de passe, informations de santé — n’ont rien à faire dans une consigne ni dans la fiche : c’est le réflexe « protéger » de la Leçon 6. Les relances, les consignes et le bilan, eux, sont justement ce qu’on attend."
+        ]
       },
       {
         "question": "Dans le bilan, qu’écrivez-vous ?",
@@ -100,9 +92,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ce qui a marché, ce qui n’a pas marché, et ce que vous referez" },
           { "key": "C", "text": "Le nom de l’assistant, rien d’autre" },
           { "key": "D", "text": "Rien, le bilan est facultatif" }
-        ],
-        "answer": "B",
-        "explanation": "Le bilan dit ce qui a marché, ce qui n’a pas marché et ce que vous referez. Aïcha note ainsi que la version haoussa demandait une relecture, et qu’elle fera une version zarma, relue elle aussi : reconnaître une limite est une preuve de sérieux. Le bilan n’est jamais facultatif."
+        ]
       },
       {
         "question": "Quand ChatGPT rédige les réponses types d’Aïcha, que fait-il, au fond ?",
@@ -111,9 +101,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Il recopie une page web qui contient déjà ces réponses" },
           { "key": "C", "text": "Il connaît déjà les horaires de la boutique d’Aïcha" },
           { "key": "D", "text": "Il applique des règles fixes écrites par un programmeur" }
-        ],
-        "answer": "A",
-        "explanation": "Un assistant comme ChatGPT produit un texte nouveau (Leçon 1) en prédisant la suite la plus probable, grâce aux nombreux exemples vus pendant son entraînement (Leçon 2). Il ne connaît pas les horaires d’Aïcha : c’est à elle de les donner dans le contexte, sinon il risque d’en inventer."
+        ]
       },
       {
         "question": "Aïcha veut des réponses types pour ses clientes. Quelle démarche est la bonne ?",
@@ -122,9 +110,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Écrire « Fais quelque chose de bien » et attendre" },
           { "key": "C", "text": "Poser la même question à dix assistants différents" },
           { "key": "D", "text": "Écrire une consigne en quatre blocs — rôle, contexte, tâche, format — puis relancer dans la même conversation" }
-        ],
-        "answer": "D",
-        "explanation": "La bonne démarche combine deux leçons : une consigne en quatre blocs — rôle, contexte, tâche, format — comme dans la Leçon 4, puis une relance dans la même conversation, où l’assistant tient compte de ce qui précède, comme dans la Leçon 3. Quelques mots vagues ou une demande floue donnent une réponse générale, peu utile."
+        ]
       },
       {
         "question": "Un ami vous demande ce que l’IA change pour le travail. Quelle réponse correspond à la Leçon 5 ?",
@@ -133,9 +119,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "« Elle n’a aucun effet en Afrique »" },
           { "key": "C", "text": "« Elle transforme surtout des tâches ; savoir demander, vérifier et adapter au terrain prend de la valeur »" },
           { "key": "D", "text": "« Un diagnostic sur photo suffit, plus besoin d’agent de vulgarisation »" }
-        ],
-        "answer": "C",
-        "explanation": "Selon l’OIT (2023), citée dans la Leçon 5, l’IA générative transforme surtout des tâches, plus qu’elle ne supprime des métiers entiers. Ce qui prend de la valeur, c’est de savoir demander, vérifier et adapter au terrain. Et un diagnostic sur photo se confirme toujours avec un agent de vulgarisation."
+        ]
       }
     ],
     "reflection": "Quel petit problème de votre quotidien allez-vous traiter pour ce projet, et auprès de qui vérifierez-vous le résultat avant de vous en servir ?",
@@ -221,9 +205,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Three" },
           { "key": "C", "text": "Five" },
           { "key": "D", "text": "Ten" }
-        ],
-        "answer": "C",
-        "explanation": "The project sheet has five parts: problem, prompts, result, verification, review. They fit on a single page, in simple sentences. Fewer parts would leave gaps in the approach; ten would make the sheet heavy without adding anything."
+        ]
       },
       {
         "question": "Which of these parts belongs on the project sheet?",
@@ -232,9 +214,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Your photo" },
           { "key": "C", "text": "Your customers' names" },
           { "key": "D", "text": "A ten-page text" }
-        ],
-        "answer": "A",
-        "explanation": "Verification is part of the sheet: you say what you checked and with whom, like the “check” reflex from Lesson 6. Your photo adds nothing, your customers' names are personal data you must never write down, and the sheet fits on one page, not ten."
+        ]
       },
       {
         "question": "Which project meets the criteria?",
@@ -243,9 +223,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "A list of AI tools" },
           { "key": "C", "text": "A screenshot with no explanation" },
           { "key": "D", "text": "A specific problem, a prompt, a follow-up, a verification and a review" }
-        ],
-        "answer": "D",
-        "explanation": "Project D ticks all five criteria: a specific problem, a complete prompt with a follow-up, a verification and a review. A business plan handed in as is, a list of tools or a screenshot with no explanation only show what the machine produced, not your approach: that is Souleymane's mistake."
+        ]
       },
       {
         "question": "What must you absolutely avoid in the project?",
@@ -254,9 +232,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Personal data, such as names or numbers" },
           { "key": "C", "text": "The review" },
           { "key": "D", "text": "Prompts" }
-        ],
-        "answer": "B",
-        "explanation": "Personal data — names, phone numbers, passwords, health information — has no place in a prompt or on the sheet: this is the “protect” reflex from Lesson 6. Follow-ups, prompts and the review, on the other hand, are exactly what is expected."
+        ]
       },
       {
         "question": "What do you write in the review?",
@@ -265,9 +241,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "What worked, what did not work, and what you will do again" },
           { "key": "C", "text": "The assistant's name, nothing else" },
           { "key": "D", "text": "Nothing, the review is optional" }
-        ],
-        "answer": "B",
-        "explanation": "The review states what worked, what did not work and what you will do again. Aïcha notes that the Hausa version needed proofreading, and that she will make a Zarma version, proofread as well: admitting a limit is a sign of seriousness. The review is never optional."
+        ]
       },
       {
         "question": "When ChatGPT writes Aïcha's ready-made replies, what is it really doing?",
@@ -276,9 +250,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "It copies a web page that already contains these replies" },
           { "key": "C", "text": "It already knows the opening hours of Aïcha's shop" },
           { "key": "D", "text": "It applies fixed rules written by a programmer" }
-        ],
-        "answer": "A",
-        "explanation": "An assistant like ChatGPT produces new text (Lesson 1) by predicting the most likely continuation, thanks to the many examples it saw during training (Lesson 2). It does not know Aïcha's opening hours: she has to give them in the context, otherwise it may invent some."
+        ]
       },
       {
         "question": "Aïcha wants ready-made replies for her customers. Which approach is right?",
@@ -287,9 +259,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Write “Do something good” and wait" },
           { "key": "C", "text": "Ask the same question to ten different assistants" },
           { "key": "D", "text": "Write a prompt in four blocks — role, context, task, format — then follow up in the same conversation" }
-        ],
-        "answer": "D",
-        "explanation": "The right approach combines two lessons: a prompt in four blocks — role, context, task, format — as in Lesson 4, then a follow-up in the same conversation, where the assistant takes into account what came before, as in Lesson 3. A few vague words or a fuzzy request get a general, not very useful answer."
+        ]
       },
       {
         "question": "A friend asks you what AI changes for work. Which answer matches Lesson 5?",
@@ -298,9 +268,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "“It has no effect in Africa”" },
           { "key": "C", "text": "“It mainly transforms tasks; knowing how to ask, check and adapt to the local reality gains value”" },
           { "key": "D", "text": "“A diagnosis from a photo is enough, no need for an extension officer”" }
-        ],
-        "answer": "C",
-        "explanation": "According to the ILO (2023), cited in Lesson 5, generative AI mainly transforms tasks rather than wiping out entire jobs. What gains value is knowing how to ask, check and adapt to the local reality. And a diagnosis from a photo is always confirmed with an extension officer."
+        ]
       }
     ],
     "reflection": "Which small problem from your daily life will you tackle for this project, and with whom will you check the result before using it?",
@@ -386,9 +354,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Uku" },
           { "key": "C", "text": "Biyar" },
           { "key": "D", "text": "Goma" }
-        ],
-        "answer": "C",
-        "explanation": "Takardar aiki tana da sassa biyar: matsala, umarni, sakamako, tabbatarwa, kimantawa. Suna kan shafi daya, da jimloli masu sauki. Idan sassan sun yi kasa da haka, za a sami gibi a cikin hanyar; goma kuwa za su nauyaya takardar ba tare da wani amfani ba."
+        ]
       },
       {
         "question": "Wanne daga cikin wadannan ne sashe na takardar aiki?",
@@ -397,9 +363,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Hotonku" },
           { "key": "C", "text": "Sunayen kwastomominku" },
           { "key": "D", "text": "Rubutu mai shafi goma" }
-        ],
-        "answer": "A",
-        "explanation": "Tabbatarwa sashe ce ta takardar: kuna fadin abin da kuka duba da wanda kuka tambaya, kamar dabi’ar « tabbatarwa » ta Darasi 6. Hotonku ba ya kara komai, sunayen kwastomominku bayanan sirri ne da bai kamata a rubuta ba, kuma takardar shafi daya ce, ba goma ba."
+        ]
       },
       {
         "question": "Wane aiki ne ya cika sharuddan?",
@@ -408,9 +372,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Jerin kayan aikin AI" },
           { "key": "C", "text": "Hoton allon waya ba tare da bayani ba" },
           { "key": "D", "text": "Matsala bayyananniya, umarni, sake tambaya, tabbatarwa da kimantawa" }
-        ],
-        "answer": "D",
-        "explanation": "Aiki D ya cika sharudda biyar: matsala bayyananniya, cikakken umarni tare da sake tambaya, tabbatarwa da kimantawa. Shirin kasuwanci da aka mika kamar yadda yake, jerin kayan aiki, ko hoton allo ba tare da bayani ba, suna nuna abin da na’ura ta samar ne kawai, ba hanyar da kuka bi ba: wannan shi ne kuskuren Souleymane."
+        ]
       },
       {
         "question": "Me dole ne a guje wa ko ta halin kaka a cikin aikin?",
@@ -419,9 +381,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Bayanan sirri, kamar sunaye ko lambobin waya" },
           { "key": "C", "text": "Kimantawa" },
           { "key": "D", "text": "Umarni" }
-        ],
-        "answer": "B",
-        "explanation": "Bayanan sirri — sunaye, lambobin waya, kalmomin sirri, bayanan lafiya — ba su da wuri a cikin umarni ko a takardar aiki: wannan ita ce dabi’ar « kariya » ta Darasi 6. Sake tambayoyi, umarni da kimantawa kuwa, su ne ainihin abin da ake so."
+        ]
       },
       {
         "question": "A cikin kimantawa, me za ku rubuta?",
@@ -430,9 +390,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Abin da ya yi aiki, abin da bai yi aiki ba, da abin da za ku sake yi" },
           { "key": "C", "text": "Sunan mataimakin, babu wani abu kuma" },
           { "key": "D", "text": "Babu komai, kimantawa ba dole ba ce" }
-        ],
-        "answer": "B",
-        "explanation": "Kimantawa tana fadin abin da ya yi aiki, abin da bai yi aiki ba, da abin da za ku sake yi. Aïcha ta rubuta cewa sigar Hausa tana bukatar a sake karantawa, kuma za ta yi sigar Zarma wadda ita ma za a sake karantawa: amincewa da iyaka alamar himma ce. Kimantawa ba ta taba zama zabi ba."
+        ]
       },
       {
         "question": "Idan ChatGPT ya rubuta amsoshin Aïcha na shirye, me yake yi a zahiri?",
@@ -441,9 +399,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Yana kwafar shafin yanar gizo da ke dauke da wadannan amsoshi" },
           { "key": "C", "text": "Ya riga ya san lokutan bude shagon Aïcha" },
           { "key": "D", "text": "Yana bin dokoki tsayayyu da wani mai shirye-shiryen kwamfuta ya rubuta" }
-        ],
-        "answer": "A",
-        "explanation": "Mataimaki kamar ChatGPT yana samar da sabon rubutu (Darasi 1) ta hanyar hasashen abin da ya fi yiwuwa ya biyo baya, saboda misalai masu yawa da ya gani lokacin horo (Darasi 2). Bai san lokutan bude shagon Aïcha ba: ita ce za ta ba da su a cikin mahalli, in ba haka ba zai iya kirkirar wasu."
+        ]
       },
       {
         "question": "Aïcha tana son amsoshi na shirye ga kwastomominta. Wace hanya ce daidai?",
@@ -452,9 +408,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ta rubuta « Yi wani abu mai kyau » ta jira" },
           { "key": "C", "text": "Ta yi tambaya iri daya ga mataimaka goma daban-daban" },
           { "key": "D", "text": "Ta rubuta umarni mai sassa hudu — rawa, mahalli, aiki, tsari — sannan ta sake tambaya a cikin hira daya" }
-        ],
-        "answer": "D",
-        "explanation": "Hanya madaidaiciya tana hada darussa biyu: umarni mai sassa hudu — rawa, mahalli, aiki, tsari — kamar a Darasi 4, sannan sake tambaya a cikin hira daya, inda mataimakin yake la’akari da abin da aka fada a baya, kamar a Darasi 3. Kalmomi kadan marasa ma’ana ko bukata maras bayyana suna kawo amsa ta gaba daya, marar amfani sosai."
+        ]
       },
       {
         "question": "Wani abokinku ya tambaye ku me AI ke canzawa a aiki. Wace amsa ce ta dace da Darasi 5?",
@@ -463,9 +417,7 @@ export const isLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "« Ba shi da wani tasiri a Afirka »" },
           { "key": "C", "text": "« Yana canza ayyuka musamman; sanin yadda ake tambaya, tabbatarwa da daidaitawa da yanayin wuri yana kara daraja »" },
           { "key": "D", "text": "« Gano cuta ta hoto ya isa, ba a bukatar jami’in fadakarwar noma »" }
-        ],
-        "answer": "C",
-        "explanation": "A cewar OIT (ILO, 2023), wadda aka ambata a Darasi 5, AI mai samar da abubuwa yana canza ayyuka musamman, fiye da kawar da sana’o’i gaba daya. Abin da ke kara daraja shi ne sanin yadda ake tambaya, tabbatarwa da daidaitawa da yanayin wuri. Kuma gano cuta ta hoto ana tabbatar da shi koyaushe a wurin jami’in fadakarwar noma."
+        ]
       }
     ],
     "reflection": "Wace karamar matsala daga rayuwarku ta yau da kullum za ku magance a wannan aiki, kuma a wurin wa za ku tabbatar da sakamakon kafin ku yi amfani da shi?",

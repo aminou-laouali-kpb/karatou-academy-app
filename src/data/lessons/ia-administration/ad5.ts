@@ -56,9 +56,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Un projet de texte non publié" },
           { "key": "C", "text": "Des éléments sans noms, avec des fonctions et des crochets" },
           { "key": "D", "text": "Un document classé" }
-        ],
-        "answer": "C",
-        "explanation": "C’est la règle de la Leçon 1 : ce que vous collez dans un outil grand public sort du service. Seuls des éléments anonymisés y entrent, avec des fonctions à la place des noms et des crochets à la place des numéros. La requête d’un usager, un projet non publié ou un document classé n’y entrent jamais."
+        ]
       },
       {
         "question": "Que contient le procès-verbal ?",
@@ -67,9 +65,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ce qui a été dit et décidé, d’après vos notes" },
           { "key": "C", "text": "Les opinions de la secrétaire" },
           { "key": "D", "text": "Les décisions probables" }
-        ],
-        "answer": "B",
-        "explanation": "Comme dans la Leçon 2, un procès-verbal constate officiellement les débats et les décisions : rien que vos notes. Une décision qui « semble logique » mais n’apparaît pas dans vos notes se supprime, ou se fait confirmer par le président de séance."
+        ]
       },
       {
         "question": "Quelle est la source qui fait foi pour une note sur un décret ?",
@@ -78,9 +74,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Le résumé d’un collègue" },
           { "key": "C", "text": "Le texte officiel, en vigueur" },
           { "key": "D", "text": "Un site d’actualités" }
-        ],
-        "answer": "C",
-        "explanation": "La Leçon 3 l’a montré : une synthèse peut se tromper, un résumé peut être daté. Seul le texte officiel fait foi, à condition qu’il soit toujours en vigueur, ni modifié ni abrogé. Chaque point de votre note se vérifie dans son article."
+        ]
       },
       {
         "question": "Que faites-vous d’un chiffre donné par l’IA ?",
@@ -89,9 +83,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Vous l’arrondissez" },
           { "key": "C", "text": "Vous le gardez s’il paraît plausible" },
           { "key": "D", "text": "Vous le supprimez toujours" }
-        ],
-        "answer": "A",
-        "explanation": "C’est le geste de la Leçon 4 : l’IA peut se tromper ou arrondir sans le dire. Vous refaites chaque calcul vous-même et vous joignez le calcul au rapport, pour que votre hiérarchie puisse le contrôler. Un chiffre plausible n’est pas un chiffre vérifié."
+        ]
       },
       {
         "question": "Le dossier de Rahila est soigné, mais la pièce 2 contient le nom d’un usager. Quel critère échoue ?",
@@ -100,9 +92,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "La fidélité" },
           { "key": "C", "text": "La vérification" },
           { "key": "D", "text": "La confidentialité" }
-        ],
-        "answer": "D",
-        "explanation": "Un nom d’usager dans une pièce est l’une des trois erreurs qui font échouer un dossier : c’est le critère de confidentialité qui tombe. La belle présentation du dossier de Rahila ne compense pas cette faute."
+        ]
       }
     ],
     "reflection": "Quelle prochaine réunion de votre service pourriez-vous documenter avec ces cinq pièces, et lequel des quatre gestes du cours vous demandera le plus de vigilance ?",
@@ -188,9 +178,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "An unpublished draft text" },
           { "key": "C", "text": "Elements without names, with job titles and square brackets" },
           { "key": "D", "text": "A classified document" }
-        ],
-        "answer": "C",
-        "explanation": "This is the rule from Lesson 1: whatever you paste into a public tool leaves the service. Only anonymised elements go in, with job titles instead of names and square brackets instead of numbers. A user’s request, an unpublished draft or a classified document never go in."
+        ]
       },
       {
         "question": "What do the minutes contain?",
@@ -199,9 +187,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "What was said and decided, according to your notes" },
           { "key": "C", "text": "The secretary’s opinions" },
           { "key": "D", "text": "Likely decisions" }
-        ],
-        "answer": "B",
-        "explanation": "As in Lesson 2, minutes officially record discussions and decisions: nothing but your notes. A decision that “seems logical” but does not appear in your notes is deleted, or confirmed by the chair of the meeting."
+        ]
       },
       {
         "question": "Which source is authoritative for a note on a decree?",
@@ -210,9 +196,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "A colleague’s summary" },
           { "key": "C", "text": "The official text, in force" },
           { "key": "D", "text": "A news website" }
-        ],
-        "answer": "C",
-        "explanation": "Lesson 3 showed it: a summary can be wrong, a digest can be out of date. Only the official text is authoritative, provided it is still in force, neither amended nor repealed. Every point in your note is checked against its article."
+        ]
       },
       {
         "question": "What do you do with a figure given by AI?",
@@ -221,9 +205,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "You round it" },
           { "key": "C", "text": "You keep it if it seems plausible" },
           { "key": "D", "text": "You always delete it" }
-        ],
-        "answer": "A",
-        "explanation": "This is the habit from Lesson 4: AI can make mistakes or round numbers without saying so. You redo every calculation yourself and attach it to the report, so that your hierarchy can check it. A plausible figure is not a verified figure."
+        ]
       },
       {
         "question": "Rahila’s file is well presented, but document 2 contains a user’s name. Which criterion fails?",
@@ -232,9 +214,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Faithfulness" },
           { "key": "C", "text": "Verification" },
           { "key": "D", "text": "Confidentiality" }
-        ],
-        "answer": "D",
-        "explanation": "A user’s name in a document is one of the three mistakes that make a file fail: the confidentiality criterion falls. The fine presentation of Rahila’s file does not make up for this fault."
+        ]
       }
     ],
     "reflection": "Which upcoming meeting in your service could you document with these five documents, and which of the course’s four habits will require the most care from you?",
@@ -320,9 +300,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Daftarin doka da ba a wallafa ba" },
           { "key": "C", "text": "Bayanai ba tare da sunaye ba, da mukamai da baka [ ]" },
           { "key": "D", "text": "Takardar sirri ta hukuma" }
-        ],
-        "answer": "C",
-        "explanation": "Wannan ita ce ka’idar Darasi 1: abin da kuka manna a kayan aikin kowa da kowa yana fita daga sashen. Bayanan da aka boye sunaye kadai ke shiga, tare da mukamai a madadin sunaye da baka [ ] a madadin lambobi. Bukatar mai neman sabis, daftarin da ba a wallafa ba ko takardar sirri ba sa shiga ko kadan."
+        ]
       },
       {
         "question": "Me procès-verbal ke kunshe da shi?",
@@ -331,9 +309,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Abin da aka fada da abin da aka yanke, bisa bayanan ku" },
           { "key": "C", "text": "Ra’ayoyin sakatariya" },
           { "key": "D", "text": "Shawarwarin da ake tsammani" }
-        ],
-        "answer": "B",
-        "explanation": "Kamar a Darasi 2, procès-verbal yana tabbatar da muhawara da shawarwari a hukumance: bayanan ku kadai. Shawarar da « ta yi kama da ma’ana » amma ba ta cikin bayanan ku ana cire ta, ko a sa shugaban taro ya tabbatar da ita."
+        ]
       },
       {
         "question": "Wace majiya ce ke da magana ta karshe ga takarda kan wata doka?",
@@ -342,9 +318,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Takaitawar wani abokin aiki" },
           { "key": "C", "text": "Rubutun hukuma, mai aiki a yau" },
           { "key": "D", "text": "Shafin labarai na intanet" }
-        ],
-        "answer": "C",
-        "explanation": "Darasi 3 ya nuna haka: takaitawa na iya yin kuskure, wani bayani na iya tsufa. Rubutun hukuma kadai ke da magana ta karshe, muddin yana aiki har yanzu, ba a gyara shi ba kuma ba a soke shi ba. Ana tantance kowace aya ta takardar ku a cikin sashenta."
+        ]
       },
       {
         "question": "Me kuke yi da lambar da AI ya bayar?",
@@ -353,9 +327,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Kuna zagaye ta" },
           { "key": "C", "text": "Kuna ajiye ta idan ta yi kama da gaskiya" },
           { "key": "D", "text": "Kullum kuna goge ta" }
-        ],
-        "answer": "A",
-        "explanation": "Wannan ita ce dabi’ar Darasi 4: AI na iya yin kuskure ko zagaye lamba ba tare da ya fada ba. Kuna sake yin kowane lissafi da kanku kuma kuna hada shi da rahoton, domin shugabanninku su iya duba shi. Lambar da ta yi kama da gaskiya ba lambar da aka tantance ba ce."
+        ]
       },
       {
         "question": "Fayil din Rahila yana da kyau, amma takarda ta 2 tana dauke da sunan wani mai neman sabis. Wane ma’auni ne ya fadi?",
@@ -364,9 +336,7 @@ export const adLesson5: Record<Language, LessonContent> = {
           { "key": "B", "text": "Aminci (fidélité)" },
           { "key": "C", "text": "Tantancewa (vérification)" },
           { "key": "D", "text": "Sirri (confidentialité)" }
-        ],
-        "answer": "D",
-        "explanation": "Sunan mai neman sabis a cikin takarda yana daya daga cikin kura-kurai uku da ke sa fayil ya fadi: ma’aunin sirri ne ya fadi. Kyakkyawan tsarin fayil din Rahila ba ya rufe wannan laifi."
+        ]
       }
     ],
     "reflection": "Wane taro na gaba a sashenku za ku iya rubuta fayil dinsa da wadannan takardu biyar, kuma wace daga cikin dabi’u hudu na kwas din za ta bukaci karin kulawa daga gare ku?",

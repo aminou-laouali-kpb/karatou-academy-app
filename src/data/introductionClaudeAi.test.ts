@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { hasAuthoredLesson, loadAuthoredLesson } from './localizedContent';
+import { hasAuthoredLesson } from './localizedContent';
+// Final assessments are checked with their server-side key merged back in.
+import { loadLessonWithKeys as loadAuthoredLesson } from './testing/finalAssessments';
 import type { Language } from './translations';
 
 const LANGS: Language[] = ['fr', 'en', 'ha'];
@@ -31,7 +33,7 @@ describe('module introduction-claude-ai', () => {
           const keys = q.options.map((o) => o.key);
           expect(new Set(keys).size, `${id}/${lang} q${qi} cles dupliquees`).toBe(keys.length);
           expect(keys, `${id}/${lang} q${qi} reponse hors options`).toContain(q.answer);
-          expect(q.explanation.trim().length).toBeGreaterThan(0);
+          expect((q.explanation ?? '').trim().length).toBeGreaterThan(0);
           q.options.forEach((o) => expect(o.text.trim().length).toBeGreaterThan(0));
         });
       });

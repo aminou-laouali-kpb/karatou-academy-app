@@ -51,9 +51,12 @@ function parseQuiz(value: unknown): QuizQuestion[] {
       explanation: str(question.explanation),
     }))
     // A question whose answer is not one of its options would soft-lock the
-    // quiz (no choice can ever be right), so it is dropped.
+    // quiz (no choice can ever be right), so it is dropped. An empty answer is
+    // a final assessment: the server keeps the key and grades the quiz.
     .filter((question) => question.question && question.options.length >= 2)
-    .filter((question) => question.options.some((option) => option.key === question.answer));
+    .filter(
+      (question) => !question.answer || question.options.some((option) => option.key === question.answer)
+    );
 }
 
 function parseGlossary(value: unknown): GlossaryItem[] {

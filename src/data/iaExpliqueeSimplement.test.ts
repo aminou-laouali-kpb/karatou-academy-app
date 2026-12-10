@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { hasAuthoredLesson, loadAuthoredLesson } from './localizedContent';
+import { hasAuthoredLesson } from './localizedContent';
+// Final assessments are checked with their server-side key merged back in.
+import { loadLessonWithKeys as loadAuthoredLesson } from './testing/finalAssessments';
 import { modules } from './mockData';
 import type { Language } from './translations';
 
@@ -44,7 +46,7 @@ describe('module ia-expliquee-simplement (cours de lancement 1)', () => {
           const keys = q.options.map((o) => o.key);
           expect(keys, `${id}/${lang} q${qi} options`).toEqual(['A', 'B', 'C', 'D']);
           expect(keys, `${id}/${lang} q${qi} reponse hors options`).toContain(q.answer);
-          expect(q.explanation.trim().length).toBeGreaterThan(0);
+          expect((q.explanation ?? '').trim().length).toBeGreaterThan(0);
         });
         // bonnes reponses variees : jamais toutes sur la meme lettre
         expect(new Set(lesson.quiz.map((q) => q.answer)).size).toBeGreaterThan(1);

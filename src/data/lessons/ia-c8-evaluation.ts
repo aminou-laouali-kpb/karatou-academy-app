@@ -67,9 +67,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Une base de données très grande qui stocke toutes les connaissances humaines."
           }
-        ],
-        "answer": "B",
-        "explanation": "L'IA désigne des techniques — notamment le machine learning — qui permettent aux machines d'accomplir des tâches cognitives à partir de données. Ce n'est pas un robot humanoïde universel ni un remplacement total de l'humain. C'est un ensemble d'outils puissants mais limités et contextuels."
+        ]
       },
       {
         "question": "Leçon 1 — Un modèle de prédiction des rendements agricoles au Sahel est entraîné uniquement sur des données de cultures européennes. Quel est le risque principal ?",
@@ -90,9 +88,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Le modèle ne pourra pas fonctionner sur téléphone mobile."
           }
-        ],
-        "answer": "B",
-        "explanation": "La qualité d'un modèle de machine learning dépend directement de la représentativité de ses données d'entraînement. Des données européennes ne capturent pas les variétés locales, les cycles saisonniers sahéliens ni les pratiques agronomiques africaines. Le résultat sera biaisé et peu fiable pour ce contexte."
+        ]
       },
       {
         "question": "Leçon 2 — Parmi les caractéristiques suivantes, laquelle est propre aux grands modèles de langage (LLM) ?",
@@ -113,9 +109,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Ils fonctionnent uniquement en anglais et ne peuvent pas traiter d'autres langues."
           }
-        ],
-        "answer": "C",
-        "explanation": "Les LLM génèrent du texte par prédiction statistique, pas par raisonnement logique vérifié. Ils peuvent produire des affirmations fausses — appelées hallucinations — avec un ton assuré. Il est donc indispensable de vérifier les informations critiques auprès de sources fiables avant de les utiliser."
+        ]
       },
       {
         "question": "Leçon 3 — Une responsable formation veut utiliser un LLM pour rédiger une synthèse destinée à sa direction. Quel prompt est le plus efficace ?",
@@ -136,9 +130,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "« Tu es responsable formation dans une entreprise de cinquante salariés. Rédige une synthèse d'une page des évaluations de la session de mars, destinée à la direction, en soulignant les compétences acquises et les écarts par rapport aux objectifs fixés. »"
           }
-        ],
-        "answer": "D",
-        "explanation": "Un prompt efficace précise le rôle attribué à l'IA, le contexte spécifique, le format attendu, le destinataire et les informations à mettre en avant. Le prompt D contient tous ces éléments. Les options A, B et C sont trop vagues pour produire un résultat exploitable, quel que soit le métier."
+        ]
       },
       {
         "question": "Leçon 4 — Quelle méthode est recommandée pour choisir un premier cas d'usage IA dans une organisation ?",
@@ -159,9 +151,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Utiliser l'outil le plus populaire sur le marché, indépendamment du contexte."
           }
-        ],
-        "answer": "B",
-        "explanation": "La bonne pratique consiste à débuter par un cas d'usage simple, mesurable et peu risqué — la traduction d'un formulaire, la mise au propre de notes de réunion ou la génération d'un modèle de rapport. Cela permet d'apprendre, de construire la confiance de l'équipe et de démontrer la valeur avant de passer à des usages plus complexes. Cela vaut pour une entreprise, une administration ou une école autant que pour une ONG."
+        ]
       },
       {
         "question": "Leçon 5 — Que signifie le principe « human-in-the-loop » dans un contexte d'automatisation professionnelle ?",
@@ -182,9 +172,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "L'IA ne peut fonctionner que si un humain est physiquement présent devant l'écran à tout moment."
           }
-        ],
-        "answer": "B",
-        "explanation": "Le human-in-the-loop signifie que l'IA assiste mais ne décide pas seule sur les questions importantes. Une personne qualifiée valide les sorties de l'IA avant action. C'est essentiel partout où une erreur touche directement quelqu'un : un client, un patient, un élève, un candidat ou un bénéficiaire."
+        ]
       },
       {
         "question": "Leçon 6 — Un outil IA de présélection de candidatures retient systématiquement les profils issus des grandes villes et écarte ceux des petites localités. Quelle en est la cause la plus probable ?",
@@ -205,9 +193,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Les connexions internet sont plus lentes dans les petites localités."
           }
-        ],
-        "answer": "C",
-        "explanation": "Les biais dans l'IA proviennent le plus souvent des données d'entraînement. Si ces données surreprésentent un type de profil ou de contexte, le modèle sera moins juste pour les autres. Identifier et corriger ces biais est une responsabilité éthique et professionnelle dans tout déploiement d'IA, en entreprise comme sur le terrain."
+        ]
       },
       {
         "question": "Leçon 6 — Vous devez analyser des listes de bénéficiaires avec noms et statuts de vulnérabilité. Quelle pratique est correcte ?",
@@ -228,9 +214,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Envoyer les données par email à l'outil IA pour un traitement plus sécurisé."
           }
-        ],
-        "answer": "B",
-        "explanation": "Les données des bénéficiaires sont sensibles et protégées par les principes humanitaires et les réglementations applicables. Il faut anonymiser ou pseudonymiser avant traitement, et n'utiliser que des outils dont la politique de confidentialité et le stockage des données sont conformes à vos obligations. Le HTTPS seul ne suffit pas."
+        ]
       },
       {
         "question": "Leçon 7 — Vous travaillez dans une zone avec une connectivité internet limitée et un budget de données mobiles restreint. Quel critère doit primer dans le choix d'un outil IA ?",
@@ -251,9 +235,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "La popularité de l'outil auprès des équipes basées à Paris ou New York."
           }
-        ],
-        "answer": "C",
-        "explanation": "Dans les contextes de faible connectivité, le premier critère de sélection d'un outil est son fonctionnement hors ligne ou en mode faible bande passante, et sa compatibilité avec les appareils réellement disponibles. Un outil inutilisable sur le terrain n'a aucune valeur, quelle que soit sa sophistication technique."
+        ]
       }
     ],
     "reflection": "Vous venez de parcourir les sept leçons du module : ce qu'est l'IA et ce qu'elle ne sait pas faire, le fonctionnement des modèles de langage, l'écriture de consignes claires, le choix d'un cas d'usage, l'automatisation avec un humain dans la boucle, l'éthique et le choix des outils. Parmi tout cela, quelle est la seule chose que vous mettrez réellement en pratique dans les trente prochains jours ? Quelle tâche confierez-vous à l'IA, quel garde-fou poserez-vous pour protéger les données des personnes concernées, et à quel signe concret saurez-vous, dans un mois, que c'était le bon choix ?",
@@ -351,9 +333,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "A very large database that stores all human knowledge."
           }
-        ],
-        "answer": "B",
-        "explanation": "AI refers to techniques — particularly machine learning — that enable machines to accomplish cognitive tasks using data. It is not a universal humanoid robot or a total replacement for humans. It is a set of powerful but limited and context-dependent tools."
+        ]
       },
       {
         "question": "Lesson 1 — An agricultural yield prediction model for the Sahel is trained only on European crop data. What is the main risk?",
@@ -374,9 +354,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "The model will not be able to run on a mobile phone."
           }
-        ],
-        "answer": "B",
-        "explanation": "The quality of a machine learning model depends directly on how representative its training data is. European data does not capture local varieties, Sahelian seasonal cycles, or African agronomic practices. The result will be biased and unreliable for this context."
+        ]
       },
       {
         "question": "Lesson 2 — Which of the following characteristics is specific to large language models (LLMs)?",
@@ -397,9 +375,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "They only work in English and cannot process other languages."
           }
-        ],
-        "answer": "C",
-        "explanation": "LLMs generate text through statistical prediction, not verified logical reasoning. They can produce false statements — called hallucinations — in a confident tone. It is therefore essential to verify critical information against reliable sources before using it."
+        ]
       },
       {
         "question": "Lesson 3 — A training manager wants to use an LLM to write a summary for senior management. Which prompt is most effective?",
@@ -420,9 +396,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "'You are the training manager of a company with fifty employees. Write a one-page summary of the March session evaluations, addressed to senior management, highlighting the skills acquired and the gaps against the stated objectives.'"
           }
-        ],
-        "answer": "D",
-        "explanation": "An effective prompt specifies the role assigned to the AI, the specific context, the expected format, the audience, and the key information to highlight. Option D contains all these elements. Options A, B, and C are too vague to produce a usable result, whatever the field."
+        ]
       },
       {
         "question": "Lesson 4 — Which approach is recommended for selecting a first AI use case in an organization?",
@@ -443,9 +417,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Use the most popular tool on the market, regardless of context."
           }
-        ],
-        "answer": "B",
-        "explanation": "Best practice is to start with a simple, measurable, and low-risk use case — translating a form, cleaning up meeting notes, or generating a report template. This allows learning, building team confidence, and demonstrating value before moving to more complex uses. It holds for a company, a public administration, or a school as much as for an NGO."
+        ]
       },
       {
         "question": "Lesson 5 — What does the 'human-in-the-loop' principle mean in a professional automation context?",
@@ -466,9 +438,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "AI can only operate if a human is physically present in front of the screen at all times."
           }
-        ],
-        "answer": "B",
-        "explanation": "Human-in-the-loop means AI assists but does not decide alone on important matters. A qualified person validates AI outputs before action. This is essential wherever an error directly affects someone: a customer, a patient, a student, an applicant, or a beneficiary."
+        ]
       },
       {
         "question": "Lesson 6 — An AI screening tool consistently shortlists applicants from large cities and rejects those from smaller towns. What is the most likely cause?",
@@ -489,9 +459,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Internet connections are slower in smaller towns."
           }
-        ],
-        "answer": "C",
-        "explanation": "Biases in AI most often come from training data. If that data over-represents one type of profile or context, the model will be less fair to the others. Identifying and correcting these biases is an ethical and professional responsibility in any AI deployment, in a company as much as in the field."
+        ]
       },
       {
         "question": "Lesson 6 — You need to analyze beneficiary lists with names and vulnerability statuses. Which practice is correct?",
@@ -512,9 +480,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Send the data by email to the AI tool for more secure processing."
           }
-        ],
-        "answer": "B",
-        "explanation": "Beneficiary data is sensitive and protected by humanitarian principles and applicable regulations. You must anonymize or pseudonymize before processing, and only use tools whose privacy policy and data storage meet your obligations. HTTPS alone is not sufficient."
+        ]
       },
       {
         "question": "Lesson 7 — You work in an area with limited internet connectivity and a restricted mobile data budget. Which criterion should take priority when choosing an AI tool?",
@@ -535,9 +501,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "The tool's popularity among teams based in Paris or New York."
           }
-        ],
-        "answer": "C",
-        "explanation": "In low-connectivity contexts, the primary selection criterion for a tool is its ability to work offline or in low-bandwidth mode, and its compatibility with devices actually available in the field. A tool that cannot be used in the field has no value, regardless of its technical sophistication."
+        ]
       }
     ],
     "reflection": "You have now worked through the seven lessons of this module: what AI is and what it cannot do, how language models work, writing clear instructions, choosing a use case, automating with a human in the loop, ethics, and picking your tools. Out of all of that, what is the one thing you will actually put into practice over the next thirty days? Which task will you hand to AI, which safeguard will you put in place to protect the data of the people involved, and what concrete sign will tell you, a month from now, that it was the right call?",
@@ -635,9 +599,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Babban bayanan da ke adana dukan ilimin dan adam."
           }
-        ],
-        "answer": "B",
-        "explanation": "AI tana nufin hanyoyi — musamman machine learning — da ke ba na'urori damar aikata ayyuka na fahimta ta amfani da bayanai. Ba ta'aziya ta duniya ba ce kuma ba cikakkiyar maye gurbin dan adam ba ce. Jerin kayan aiki ne masu karfi amma masu iyakoki kuma suna dogaro da yanayin da ake amfani da su."
+        ]
       },
       {
         "question": "Darasin 1 — An horar da samfurin hasashen girbin noma a Sahel akan bayanan noma na Turai kawai. Menene mafi girman hadarin?",
@@ -658,9 +620,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Samfurin ba zai iya aiki a wayar hannu ba."
           }
-        ],
-        "answer": "B",
-        "explanation": "Ingancin samfurin machine learning ya dogara kai tsaye akan yadda bayanai na horarwa suka wakilci gaskiya. Bayanai na Turai ba sa kama nau'ukan gida, lokutan damina na Sahel, ko ayyukan noma na Afirka. Sakamakon zai kasance mai son zuciya kuma mara aminci ga wannan yanayi."
+        ]
       },
       {
         "question": "Darasin 2 — Daga cikin wadannan halaye, wanne ne na musamman ga manyan samfuran harshe (LLM)?",
@@ -681,9 +641,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Suna aiki ne kawai a Turanci kuma ba za su iya sarrafa wasu harsunan ba."
           }
-        ],
-        "answer": "C",
-        "explanation": "LLM suna kirkirar rubutu ta hanyar hasashen lissafi, ba hujja ta dabaru mai tabbaci ba. Suna iya samar da fada karya — wanda ake kira hallucinations — da sautin da yake da yakini. Don haka yana da muhimmanci a tabbatar da bayanan da suka fi muhimmanci daga hukumomi kafin amfani da su."
+        ]
       },
       {
         "question": "Darasin 3 — Shugabar horaswa tana son amfani da LLM don rubuta takaitaccen rahoto ga shugabanci. Wane prompt ne mafi inganci?",
@@ -704,9 +662,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "'Ke shugabar horaswa ce a wani kamfani mai ma'aikata hamsin. Rubuta takaitaccen shafi daya na kimantawar taron horaswa na Maris, nufin shugabanci, kina mai nuni ga kwarewar da aka samu da gibin da ke akwai daga makasudan da aka sanya.'"
           }
-        ],
-        "answer": "D",
-        "explanation": "Prompt mai inganci yana fayyace rawa da aka ba AI, takamaiman mahallin, tsarin da ake tsammani, mai sauraro, da bayanan da ya fi muhimmanci don nuni. Zabi D yana dauke da dukkan wadannan abubuwa. Zabubbukan A, B, da C sun yi kasa da kyau don samar da sakamako mai amfani, a kowace sana'a."
+        ]
       },
       {
         "question": "Darasin 4 — Wace hanya aka ba da shawarar don zabar farkon amfani da AI a wata kungiya?",
@@ -727,9 +683,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Yi amfani da kayan aikin da ya fi shahara a kasuwa, ba tare da la'akari da yanayi ba."
           }
-        ],
-        "answer": "B",
-        "explanation": "Ka'idar da ta fi kyau ita ce fara da amfani mai sauki, za a iya aunawa, kuma mara hadari — fassara fom, tsaftace bayanan taro, ko kirkirar samfurin rahoto. Wannan yana ba damar koyo, gina amincin kungiya, da nuna daraja kafin tafiya zuwa amfani mai hadaddun yanayi. Wannan yana aiki ga kamfani, ma'aikatar gwamnati, ko makaranta kamar yadda yake ga NGO."
+        ]
       },
       {
         "question": "Darasin 5 — Menene ma'anar ka'idar 'dan adam a cikin tsarin' a yanayin atomatik na aiki?",
@@ -750,9 +704,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "AI na iya aiki ne kawai idan dan adam yana a gaban allon koyaushe."
           }
-        ],
-        "answer": "B",
-        "explanation": "Human-in-the-loop yana nufin AI tana taimakawa amma ba ta yanke shawara kadai a kan muhimman al'amura ba. Mutum mai cancanta yana tabbatar da abubuwan da AI ta samar kafin aiki. Wannan yana da muhimmanci duk inda kuskure zai iya shafar wani kai tsaye: abokin ciniki, mara lafiya, dalibi, mai neman aiki, ko mai amfana."
+        ]
       },
       {
         "question": "Darasin 6 — Kayan aikin AI na tantance masu neman aiki yana koyaushe zabar mutanen manyan birane yana kuma kin na kananan garuruwa. Menene mafi yiwuwar dalilin?",
@@ -773,9 +725,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Hadin intanet ya fi jinkiri a kananan garuruwa."
           }
-        ],
-        "answer": "C",
-        "explanation": "Son zuciya a cikin AI yawanci yana fitowa daga bayanai na horarwa. Idan wadancan bayanai sun wakilci wani nau'in mutane ko yanayi fiye da kima, samfurin ba zai yi adalci ba ga sauran. Gano da gyara wadannan son zuciya alhakin da'a ne na kwararru a kowace tura AI, a kamfani kamar yadda yake a filin aiki."
+        ]
       },
       {
         "question": "Darasin 6 — Kuna bukatar nazarin jerin masu amfana tare da sunaye da yanayin rauni. Wace ka'ida ce ta daidai?",
@@ -796,9 +746,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Aika bayanai ta imel zuwa kayan aikin AI don sarrafa da ya fi aminci."
           }
-        ],
-        "answer": "B",
-        "explanation": "Bayanai na masu amfana suna da matukar mahimmanci kuma ka'idodin agaji da dokokin da ake amfani da su suna kare su. Dole ne a cire sunayen ko sauya su kafin sarrafa, kuma a yi amfani kawai da kayan aikin da manufar sirri da adana bayanansu suka dace da alhakinku. HTTPS kadai bai isa ba."
+        ]
       },
       {
         "question": "Darasin 7 — Kuna aiki a yankin da hadin intanet ke da iyaka kuma kasafin kudi na bayanan waya yana karami. Wane ma'auni ya kamata ya yi fifiko wajen zabar kayan aikin AI?",
@@ -819,9 +767,7 @@ export const iaLessonC8: Record<Language, LessonContent> = {
             "key": "D",
             "text": "Shahararriyar kayan aikin a tsakanin kungiyoyi da ke Paris ko New York."
           }
-        ],
-        "answer": "C",
-        "explanation": "A yanayin hadin intanet kasa, ma'aunin zabe na farko na kayan aiki shi ne ikon aiki ba tare da intanet ba ko a cikin karancin bandwidth, da kuma dacewarsa da na'urori da suke samuwa a filin aiki. Kayan aiki da ba za a iya amfani da shi a filin aiki ba yana da daraja sifili, ba tare da la'akari da ingancin fasaharsa ba."
+        ]
       }
     ],
     "reflection": "Ka gama darussa bakwai na wannan sashe: menene AI da abin da ba ya iya yi, yadda samfuran harshe ke aiki, rubuta umarni bayyananne, zabar amfani da ya dace, sarrafa aiki tare da mutum a cikin da'irar, da'a, da zabar kayan aiki. Daga cikin duk wannan, menene abu daya da za ka aiwatar da gaske a cikin kwanaki talatin masu zuwa? Wane aiki za ka mika wa AI, wace kariya za ka sanya don kare bayanan mutanen da abin ya shafa, kuma wace alama bayyananniya za ta nuna maka, bayan wata daya, cewa zabinka ya yi daidai?",

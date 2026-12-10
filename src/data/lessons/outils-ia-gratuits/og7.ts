@@ -56,9 +56,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Par la tâche réelle, puis sa famille d’outils" },
           { "key": "C", "text": "Par l’application la plus récente" },
           { "key": "D", "text": "Par un abonnement" }
-        ],
-        "answer": "B",
-        "explanation": "La Leçon 1 l’a posé : la tâche d’abord. Une tâche réelle de votre semaine se relie à une famille (assistants, recherche sourcée, image, audio, documents), et c’est seulement ensuite que l’on choisit un outil dans cette famille. Partir de l’outil à la mode, de la nouveauté ou d’un abonnement, c’est choisir avant de savoir ce dont on a besoin."
+        ]
       },
       {
         "question": "ChatGPT, Gemini et Claude sont des applications. Qu’est-ce qui tourne derrière elles ?",
@@ -67,9 +65,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Un réseau social" },
           { "key": "C", "text": "Des modèles d’IA, que l’application utilise pour répondre" },
           { "key": "D", "text": "Une liste de clients" }
-        ],
-        "answer": "C",
-        "explanation": "L’application n’est pas le modèle (Leçon 1). L’application est la fenêtre dans laquelle vous tapez ; le modèle d’IA est ce qui produit la réponse, derrière. Ce repère explique les Leçons 5 et 6 : certains modèles ouverts se téléchargent et tournent sur votre propre appareil, sans l’application en ligne."
+        ]
       },
       {
         "question": "Quelle preuve montre qu’un choix d’assistant a été testé ?",
@@ -78,9 +74,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Le nombre de téléchargements" },
           { "key": "C", "text": "Un avis lu en ligne" },
           { "key": "D", "text": "Le conseil d’un ami" }
-        ],
-        "answer": "A",
-        "explanation": "La Leçon 2 a montré la méthode : une seule consigne, mot pour mot, dans une nouvelle conversation à chaque fois, puis la grille (consigne respectée, rien d’inventé, clarté, langue). Le nombre de téléchargements, un avis ou un conseil disent ce qui plaît aux autres, pas ce qui marche pour votre tâche."
+        ]
       },
       {
         "question": "Dans Perplexity, une source de votre dossier est un article d’une année passée. Que faites-vous ?",
@@ -89,9 +83,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Vous la traduisez" },
           { "key": "C", "text": "Vous la supprimez sans rien dire" },
           { "key": "D", "text": "Vous la remplacez par la page officielle, avec son lien et sa date" }
-        ],
-        "answer": "D",
-        "explanation": "Un numéro ne prouve rien (Leçon 3) : on ouvre la source et on se demande qui parle, quand, et si c’est bien écrit dedans. Un article ancien peut donner une date périmée. Votre preuve doit être la page officielle de l’organisme concerné, notée avec son lien et sa date de vérification."
+        ]
       },
       {
         "question": "Quelle règle de données est correcte ?",
@@ -100,9 +92,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Aucun nom, numéro ni photo de client dans un assistant en ligne" },
           { "key": "C", "text": "Les numéros, mais pas les noms" },
           { "key": "D", "text": "Les photos, mais pas les numéros" }
-        ],
-        "answer": "B",
-        "explanation": "La Leçon 4 l’a montré : payer ajoute des fonctions, pas une protection automatique. Une bonne règle de données tient en une phrase et ne laisse aucune exception : ni nom, ni numéro, ni photo de client dans un assistant en ligne. Vous l’écrivez dans votre dossier, puis vous la respectez."
+        ]
       },
       {
         "question": "Koffi installe une IA sur un téléphone qui a peu d’espace libre. Quel est le bon choix ?",
@@ -111,9 +101,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Un modèle téléchargé à chaque question" },
           { "key": "C", "text": "Un modèle prévu pour ordinateur" },
           { "key": "D", "text": "Le plus petit modèle proposé, téléchargé une seule fois en wifi" }
-        ],
-        "answer": "D",
-        "explanation": "Le meilleur modèle est celui que votre appareil supporte (Leçon 5). Sur un téléphone limité, on prend le plus petit modèle proposé et on le télécharge une seule fois, en wifi, pour économiser ses données. Ensuite, il répond en mode avion. Un gros modèle saturerait le téléphone ou ne tournerait pas."
+        ]
       },
       {
         "question": "Que signifie « 4B », et que faut-il vérifier avant de l’installer avec LM Studio ?",
@@ -122,9 +110,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Quatrième version ; la couleur de l’écran" },
           { "key": "C", "text": "Quatre gigaoctets ; la vitesse d’Internet" },
           { "key": "D", "text": "Quatre langues ; le clavier" }
-        ],
-        "answer": "A",
-        "explanation": "Le « B » vient de l’anglais billion, milliard (Leçon 6) : « 4B » signifie environ quatre milliards de paramètres. Plus ce nombre est grand, plus le modèle demande de mémoire vive. Avant de télécharger, vous vérifiez donc la mémoire vive libre de votre ordinateur ; si elle manque, le modèle devient lent ou ne se charge pas."
+        ]
       },
       {
         "question": "Un dossier liste vingt applications, dont trois IA installées, sans test ni plan B. Est-il recevable ?",
@@ -133,9 +119,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Oui, s’il contient des IA installées" },
           { "key": "C", "text": "Non : une liste n’est pas un choix, il revient pour test, raison et plan B" },
           { "key": "D", "text": "Oui, si les outils sont connus" }
-        ],
-        "answer": "C",
-        "explanation": "Le projet évalue un raisonnement, pas une collection. Même avec des IA installées, un dossier sans test, sans raison et sans plan B ne remplit pas les critères « choix testé » et « plan B ». Il revient pour être complété : peu d’outils bien choisis valent mieux qu’une longue liste."
+        ]
       }
     ],
     "reflection": "Parmi les tâches de votre semaine, laquelle confieriez-vous à une IA installée sur votre propre appareil plutôt qu’à un assistant en ligne, et quelle règle de données écririez-vous pour la protéger ?",
@@ -221,9 +205,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "With the real task, then its tool family" },
           { "key": "C", "text": "With the newest app" },
           { "key": "D", "text": "With a subscription" }
-        ],
-        "answer": "B",
-        "explanation": "Lesson 1 set the rule: the task first. A real task from your week links to a family (assistants, sourced search, image, audio, documents), and only then do you choose a tool within that family. Starting from the trendy tool, the newest app or a subscription means choosing before knowing what you need."
+        ]
       },
       {
         "question": "ChatGPT, Gemini and Claude are apps. What runs behind them?",
@@ -232,9 +214,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "A social network" },
           { "key": "C", "text": "AI models, which the app uses to answer" },
           { "key": "D", "text": "A customer list" }
-        ],
-        "answer": "C",
-        "explanation": "The app is not the model (Lesson 1). The app is the window you type into; the AI model is what produces the answer, behind it. This landmark explains Lessons 5 and 6: some open models can be downloaded and run on your own device, without the online app."
+        ]
       },
       {
         "question": "Which piece of evidence shows that a choice of assistant was tested?",
@@ -243,9 +223,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "The number of downloads" },
           { "key": "C", "text": "A review read online" },
           { "key": "D", "text": "A friend’s advice" }
-        ],
-        "answer": "A",
-        "explanation": "Lesson 2 showed the method: a single prompt, word for word, in a new conversation each time, then the grid (prompt followed, nothing invented, clarity, language). The number of downloads, a review or advice tell you what others like, not what works for your task."
+        ]
       },
       {
         "question": "In Perplexity, one source in your file is an article from a past year. What do you do?",
@@ -254,9 +232,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "You translate it" },
           { "key": "C", "text": "You delete it without saying anything" },
           { "key": "D", "text": "You replace it with the official page, with its link and date" }
-        ],
-        "answer": "D",
-        "explanation": "A number proves nothing (Lesson 3): you open the source and ask who is speaking, when, and whether it is really written there. An old article may give an outdated date. Your evidence must be the official page of the organisation concerned, noted with its link and the date you checked it."
+        ]
       },
       {
         "question": "Which data rule is correct?",
@@ -265,9 +241,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "No customer name, number or photo in an online assistant" },
           { "key": "C", "text": "Numbers, but not names" },
           { "key": "D", "text": "Photos, but not numbers" }
-        ],
-        "answer": "B",
-        "explanation": "Lesson 4 showed it: paying adds features, not automatic protection. A good data rule fits in one sentence and leaves no exception: no customer name, number or photo in an online assistant. You write it in your file, then you stick to it."
+        ]
       },
       {
         "question": "Koffi installs an AI on a phone with little free space. What is the right choice?",
@@ -276,9 +250,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "A model downloaded for each question" },
           { "key": "C", "text": "A model meant for a computer" },
           { "key": "D", "text": "The smallest model offered, downloaded only once over wifi" }
-        ],
-        "answer": "D",
-        "explanation": "The best model is the one your device can handle (Lesson 5). On a limited phone, you take the smallest model offered and download it only once, over wifi, to save your mobile data. After that, it answers in airplane mode. A big model would fill up the phone or would not run."
+        ]
       },
       {
         "question": "What does “4B” mean, and what must you check before installing it with LM Studio?",
@@ -287,9 +259,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Fourth version; the screen colour" },
           { "key": "C", "text": "Four gigabytes; the Internet speed" },
           { "key": "D", "text": "Four languages; the keyboard" }
-        ],
-        "answer": "A",
-        "explanation": "The “B” stands for billion (Lesson 6): “4B” means about four billion parameters. The bigger this number, the more RAM the model needs. Before downloading, you therefore check your computer’s free RAM; if there is not enough, the model becomes slow or does not load."
+        ]
       },
       {
         "question": "A file lists twenty apps, including three installed AIs, with no test and no plan B. Is it acceptable?",
@@ -298,9 +268,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Yes, if it contains installed AIs" },
           { "key": "C", "text": "No: a list is not a choice, it is sent back for a test, a reason and a plan B" },
           { "key": "D", "text": "Yes, if the tools are well known" }
-        ],
-        "answer": "C",
-        "explanation": "The project assesses reasoning, not a collection. Even with installed AIs, a file with no test, no reason and no plan B does not meet the “tested choice” and “plan B” criteria. It is sent back to be completed: a few well-chosen tools are worth more than a long list."
+        ]
       }
     ],
     "reflection": "Among the tasks in your week, which one would you hand to an AI installed on your own device rather than to an online assistant, and what data rule would you write to protect it?",
@@ -386,9 +354,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Da aikin gaske, sannan rukunin kayan aikinsa" },
           { "key": "C", "text": "Da manhaja mafi sabo" },
           { "key": "D", "text": "Da biyan kudin rajista" }
-        ],
-        "answer": "B",
-        "explanation": "Darasi 1 ya kafa ka’idar: aikin farko. Aikin gaske daga makon ku yana danganta da rukuni (mataimakan AI, bincike mai majiya, hoto, sauti, takardu), sannan kawai ake zabar kayan aiki a cikin wannan rukuni. Farawa da kayan aikin da ake yayi, sabuwar manhaja ko biyan kudin rajista yana nufin zabi kafin a san abin da ake bukata."
+        ]
       },
       {
         "question": "ChatGPT, Gemini da Claude manhajoji ne. Me ke aiki a bayansu?",
@@ -397,9 +363,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Kafar sada zumunta" },
           { "key": "C", "text": "Samfuran AI, wadanda manhajar ke amfani da su don amsawa" },
           { "key": "D", "text": "Jerin abokan ciniki" }
-        ],
-        "answer": "C",
-        "explanation": "Manhaja ba ita ce samfurin AI ba (Darasi 1). Manhaja ita ce tagar da kuke rubutu a ciki; samfurin AI shi ne ke samar da amsa, a baya. Wannan alama tana bayyana Darasi 5 da 6: wasu samfura na budadden tushe ana iya sauke su su yi aiki a na’urarku, ba tare da manhajar kan layi ba."
+        ]
       },
       {
         "question": "Wace hujja ce ke nuna cewa an gwada zabin mataimakin AI?",
@@ -408,9 +372,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Yawan saukewa" },
           { "key": "C", "text": "Ra’ayin da aka karanta a intanet" },
           { "key": "D", "text": "Shawarar aboki" }
-        ],
-        "answer": "A",
-        "explanation": "Darasi 2 ya nuna hanyar: umarni guda, kalma bayan kalma, a sabuwar tattaunawa kowane lokaci, sannan teburin (an bi umarni, babu kirkira, saukin fahimta, harshe). Yawan saukewa, ra’ayi ko shawara suna nuna abin da wasu ke so, ba abin da ke aiki ga aikinku ba."
+        ]
       },
       {
         "question": "A cikin Perplexity, daya daga cikin majiyoyin fayil dinku labari ne na wata shekarar da ta wuce. Me za ku yi?",
@@ -419,9 +381,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ku fassara ta" },
           { "key": "C", "text": "Ku goge ta ba tare da cewa komai ba" },
           { "key": "D", "text": "Ku maye gurbinta da shafin hukuma, tare da mahadarsa da kwanan watansa" }
-        ],
-        "answer": "D",
-        "explanation": "Lamba ba ta tabbatar da komai ba (Darasi 3): kuna bude majiyar ku tambayi wa ke magana, yaushe, kuma shin da gaske an rubuta haka a ciki. Tsohon labari na iya ba da kwanan watan da ya wuce. Hujjarku dole ne ta zama shafin hukuma na kungiyar da abin ya shafa, tare da mahadarsa da ranar da kuka tantance shi."
+        ]
       },
       {
         "question": "Wace dokar bayanai ce daidai?",
@@ -430,9 +390,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Babu sunan abokin ciniki, lambarsa ko hotonsa a cikin mataimakin AI na kan layi" },
           { "key": "C", "text": "Lambobi, amma ba sunaye ba" },
           { "key": "D", "text": "Hotuna, amma ba lambobi ba" }
-        ],
-        "answer": "B",
-        "explanation": "Darasi 4 ya nuna: biya yana kara ayyuka, ba kariya ta kai tsaye ba. Dokar bayanai mai kyau tana cikin jumla daya kuma ba ta barin wani kebewa: babu suna, lamba ko hoton abokin ciniki a cikin mataimakin AI na kan layi. Kuna rubuta ta a fayil dinku, sannan ku bi ta."
+        ]
       },
       {
         "question": "Koffi yana girka AI a wayar da ke da karancin sarari. Menene zabi daidai?",
@@ -441,9 +399,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Samfurin da ake saukewa a kowace tambaya" },
           { "key": "C", "text": "Samfurin da aka tanada don kwamfuta" },
           { "key": "D", "text": "Mafi kankantar samfurin da aka gabatar, wanda ake saukewa sau daya kawai ta wifi" }
-        ],
-        "answer": "D",
-        "explanation": "Mafi kyawun samfuri shi ne wanda na’urarku za ta iya dauka (Darasi 5). A waya mai iyakantaccen sarari, ana daukar mafi kankantar samfurin da aka gabatar a sauke shi sau daya kawai, ta wifi, don tattalin data. Bayan haka, yana amsawa a yanayin jirgin sama. Babban samfuri zai cika wayar ko ba zai yi aiki ba."
+        ]
       },
       {
         "question": "Me « 4B » ke nufi, kuma me ya kamata a duba kafin a girka shi da LM Studio?",
@@ -452,9 +408,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "Siga ta hudu; launin allo" },
           { "key": "C", "text": "Gigabyte hudu; saurin intanet" },
           { "key": "D", "text": "Harsuna hudu; madannin rubutu" }
-        ],
-        "answer": "A",
-        "explanation": "« B » ya fito ne daga kalmar Turanci billion, wato biliyan (Darasi 6): « 4B » na nufin kusan biliyan hudu na sigogi. Idan wannan adadi ya fi girma, samfurin yana bukatar karin RAM. Kafin sauke shi, saboda haka, kuna duba sararin RAM na kwamfutarku; idan bai isa ba, samfurin zai yi jinkiri ko ba zai loda ba."
+        ]
       },
       {
         "question": "Wani fayil yana lissafa manhajoji ashirin, ciki har da AI uku da aka girka, ba tare da gwaji ko zabi na biyu ba. Za a karbe shi?",
@@ -463,9 +417,7 @@ export const ogLesson7: Record<Language, LessonContent> = {
           { "key": "B", "text": "E, idan yana da AI da aka girka" },
           { "key": "C", "text": "A’a: jeri ba zabi ba ne, zai dawo don gwaji, dalili da zabi na biyu" },
           { "key": "D", "text": "E, idan kayan aikin sanannu ne" }
-        ],
-        "answer": "C",
-        "explanation": "Aikin yana kimanta tunani, ba tarin abubuwa ba. Ko da akwai AI da aka girka, fayil ba tare da gwaji, dalili da zabi na biyu ba bai cika ma’aunin « zabin da aka gwada » da « zabi na biyu » ba. Zai dawo don a cika shi: kayan aiki kadan da aka zaba da kyau sun fi dogon jeri."
+        ]
       }
     ],
     "reflection": "Daga cikin ayyukan makon ku, wanne za ku ba wa AI da aka girka a na’urarku maimakon mataimakin AI na kan layi, kuma wace dokar bayanai za ku rubuta don kare shi?",

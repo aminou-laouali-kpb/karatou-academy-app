@@ -779,7 +779,11 @@ export function LearningProvider({ children }: { children: ReactNode }) {
     return Math.round((getCompletedCourseIds(moduleSlug).length / module.courses.length) * 100);
   };
 
-  const completeCourse = (moduleSlug: string, courseId: string, quiz?: { lang: string; answers: string[] }) => {
+  const completeCourse = (
+    moduleSlug: string,
+    courseId: string,
+    quiz?: { lang: string; answers: string[]; graded?: boolean }
+  ) => {
     const currentIds = state.completedCourses[moduleSlug] || [];
     const nextIds = currentIds.includes(courseId) ? currentIds : [...currentIds, courseId];
 
@@ -798,7 +802,11 @@ export function LearningProvider({ children }: { children: ReactNode }) {
       };
     });
 
-    if (user && authMode === 'supabase') {
+    if (user && authMode === 'supabase' && quiz?.graded) {
+      setRejectedCompletion((current) =>
+        current?.moduleSlug === moduleSlug && current.courseId === courseId ? null : current
+      );
+    } else if (user && authMode === 'supabase') {
       // Written to the per-user outbox first, then sent: a failed or offline
       // send is retried on reconnection instead of being lost.
       enqueueCompletion(user.id, {

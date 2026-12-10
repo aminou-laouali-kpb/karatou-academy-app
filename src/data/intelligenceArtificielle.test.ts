@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { hasAuthoredLesson, loadAuthoredLesson } from './localizedContent';
+import { hasAuthoredLesson } from './localizedContent';
+// Final assessments are checked with their server-side key merged back in.
+import { loadLessonWithKeys as loadAuthoredLesson } from './testing/finalAssessments';
 import { modules } from './mockData';
 import type { Language } from './translations';
 
@@ -42,7 +44,7 @@ describe('module intelligence-artificielle', () => {
           expect(keys, `${id}/${lang} q${qi} options`).toEqual(['A', 'B', 'C', 'D']);
           expect(keys, `${id}/${lang} q${qi} reponse hors options`).toContain(q.answer);
           expect(q.question.trim().length).toBeGreaterThan(0);
-          expect(q.explanation.trim().length).toBeGreaterThan(0);
+          expect((q.explanation ?? '').trim().length).toBeGreaterThan(0);
           q.options.forEach((o) => expect(o.text.trim().length).toBeGreaterThan(0));
         });
       });
@@ -67,7 +69,7 @@ describe('module intelligence-artificielle', () => {
     for (const id of IDS) {
       for (const lang of LANGS) {
         const lesson = await loadAuthoredLesson(SLUG, id, lang);
-        const answers = lesson?.quiz.map((q) => q.answer) ?? [];
+        const answers = lesson?.quiz.map((q) => q.answer ?? '') ?? [];
         const counts = new Map<string, number>();
         answers.forEach((a) => counts.set(a, (counts.get(a) ?? 0) + 1));
         // un apprenant ne doit pas pouvoir reussir en cochant toujours la meme lettre

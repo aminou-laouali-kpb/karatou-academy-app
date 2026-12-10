@@ -23,7 +23,15 @@ export interface LearningContextValue {
   isCourseCompleted: (moduleSlug: string, courseId: string) => boolean;
   getProgress: (moduleSlug: string) => number;
   /** `quiz`: the learner's answers, graded by the server before the lesson counts. */
-  completeCourse: (moduleSlug: string, courseId: string, quiz?: { lang: string; answers: string[] }) => string[];
+  /**
+   * `quiz.graded`: the server already graded and recorded the lesson (final
+   * assessment), so nothing is queued for it.
+   */
+  completeCourse: (
+    moduleSlug: string,
+    courseId: string,
+    quiz?: { lang: string; answers: string[]; graded?: boolean }
+  ) => string[];
   rejectedCompletion: RejectedCompletion | null;
   clearRejectedCompletion: () => void;
   issueCertificate: (user: DemoUser, moduleSlug: string) => Promise<Certificate | null>;

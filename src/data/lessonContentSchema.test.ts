@@ -96,6 +96,15 @@ describe('parseLessonContent', () => {
     expect(parsed?.quiz[0].answer).toBe('b');
   });
 
+  it('keeps final-assessment questions shipped without their answer key', () => {
+    const parsed = parseLessonContent({
+      ...validBody,
+      quiz: [{ question: 'Évaluation', options: [{ key: 'A', text: 'Un' }, { key: 'B', text: 'Deux' }] }],
+    });
+    expect(parsed?.quiz).toHaveLength(1);
+    expect(parsed?.quiz[0].answer).toBe('');
+  });
+
   it('drops quiz questions with fewer than two options', () => {
     const parsed = parseLessonContent({
       ...validBody,

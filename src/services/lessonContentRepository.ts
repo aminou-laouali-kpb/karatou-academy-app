@@ -99,6 +99,37 @@ export async function fetchLessonBundle(courseId: string): Promise<LessonBundle>
 }
 
 /**
+ * Final assessments are stored without their answers and explanations
+ * (karatou_hide_final_quiz_answers). The editor gets them back from the server
+ * (platform admins only) so a save never loses them; questions whose count no
+ * longer matches the key are left blank.
+ */
+export async function fillFinalQuizKeys(courseId: string, bundle: LessonBundle): Promise<LessonBundle> {
+  const hidden = LESSON_LANGUAGES.some((lang) => bundle[lang]?.quiz.some((question) => !question.answer));
+  if (!hidden || !isSupabaseConfigured || !supabase) return bundle;
+
+  const { data, error } = await supabase.rpc('karatou_admin_final_quiz', { input_course_id: courseId });
+  if (error) throw new Error(error.message);
+  const keys = (data ?? {}) as Partial<Record<Language, { answers?: string[]; explanations?: string[] }>>;
+
+  const filled: LessonBundle = { ...bundle };
+  for (const lang of LESSON_LANGUAGES) {
+    const lesson = bundle[lang];
+    const key = keys[lang];
+    if (!lesson || !key?.answers || key.answers.length !== lesson.quiz.length) continue;
+    filled[lang] = {
+      ...lesson,
+      quiz: lesson.quiz.map((question, index) => ({
+        ...question,
+        answer: question.answer || key.answers?.[index] || '',
+        explanation: question.explanation || key.explanations?.[index] || '',
+      })),
+    };
+  }
+  return filled;
+}
+
+/**
  * Persists the bundle. Languages absent from `bundle` are removed from the
  * column, so clearing a translation in the editor clears it in production too.
  */

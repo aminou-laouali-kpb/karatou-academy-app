@@ -62,3 +62,31 @@ test.describe('Certificate lookup page', () => {
     await expect(page.getByRole('heading', { name: 'Certificat Vérifié' })).toBeVisible();
   });
 });
+
+test.describe('Final assessment', () => {
+  test('ships without answers and is graded once, at the end', async ({ page }) => {
+    await demoLogin(page, 'learner');
+    await page.goto('/learn/data-analysis/d6');
+
+    await page.getByRole('button', { name: 'Marquer terminée' }).click();
+    await expect(page.getByText(/^Évaluation finale : répondez à toutes les questions/)).toBeVisible();
+    // No per-question correction: nothing in the page knows the answers.
+    await expect(page.getByRole('button', { name: 'Valider ma réponse' })).toHaveCount(0);
+
+    const submit = page.getByRole('button', { name: 'Envoyer mes réponses' });
+    const dots = page.getByRole('button', { name: /^Question \d+$/ });
+    const total = await dots.count();
+    expect(total).toBeGreaterThan(1);
+    for (let index = 0; index < total; index += 1) {
+      await expect(submit).toBeDisabled();
+      await dots.nth(index).click();
+      await page.getByRole('radiogroup').getByRole('radio').first().check();
+    }
+    await submit.click();
+
+    // Demo mode has no server to grade against; production goes through
+    // karatou_submit_final_assessment (scripts/verify-final-assessments.sql).
+    await expect(page.getByText(/Quiz réussi — mode démonstration/)).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Déjà terminée' })).toBeVisible();
+  });
+});

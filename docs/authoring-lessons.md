@@ -115,6 +115,19 @@ Apply that migration **with** the deploy of the new lessons. Until it is
 applied, learners on the new version get "this quiz has been updated" and their
 completion waits on the device. Lessons published from `/admin/lecons` need
 nothing: a trigger refreshes their keys on save.
+
+**Final assessments** (the lesson that unlocks the certificate: c8, cl6, d6,
+ag8, ad5, is7, og7) never ship their answers or explanations. In their lesson
+file the quiz has questions and options only; the key and the explanations
+(per language) live in `supabase/final-assessments.json`. Edit them there, then
+run the two commands above. The app sends the whole quiz to
+`karatou_submit_final_assessment` (online only, 10 attempts per day) and shows
+the detail and the explanations only once it is passed. From `/admin/lecons`,
+the editor loads the key from the server and the database removes it from
+`lesson_content` on save. To make another lesson a final assessment, add it to
+`supabase/final-assessments.json`, strip `answer` and `explanation` from its
+file, regenerate the SQL, and re-save its CMS body once
+(`update public.karatou_courses set lesson_content = lesson_content where id = '…'`).
 - All three languages are required by the type; if a translation isn't ready
   yet, reuse the FR text as a temporary placeholder so the screen stays usable.
 - For many lessons, consider moving each module's content into its own file

@@ -56,9 +56,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "L’assistant n’utilise jamais Internet." },
           { "key": "C", "text": "L’agent reçoit un objectif et agit avec des outils, étape par étape." },
           { "key": "D", "text": "L’agent coûte toujours plus cher." }
-        ],
-        "answer": "C",
-        "explanation": "Un assistant répond quand on lui parle. Un agent reçoit un objectif, utilise des outils (recherche web, fichiers, e-mails) et travaille en boucle : observer, décider, agir, vérifier. La vitesse d’écriture ou le coût ne font pas la différence."
+        ]
       },
       {
         "question": "Leçon 1 — Avec la consigne « architecte d’agents », que fait l’IA avant de proposer la fiche ?",
@@ -67,9 +65,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Elle crée l’agent sans rien demander." },
           { "key": "C", "text": "Elle envoie un e-mail à votre équipe." },
           { "key": "D", "text": "Elle choisit toujours la méthode 5." }
-        ],
-        "answer": "A",
-        "explanation": "La consigne demande d’abord trois questions, pour bien cerner le besoin, puis la fiche en six rubriques et la méthode la plus simple qui suffit. L’IA conçoit, vous décidez : elle ne crée ni n’envoie rien toute seule."
+        ]
       },
       {
         "question": "Leçon 2 — Dans un projet Claude, un GPT personnalisé ou un Gem, que pose-t-on une fois pour toutes ?",
@@ -78,9 +74,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Des instructions et des fichiers." },
           { "key": "C", "text": "Un numéro WhatsApp." },
           { "key": "D", "text": "Une clé d’API." }
-        ],
-        "answer": "B",
-        "explanation": "La méthode 1 évite de réexpliquer son contexte à chaque conversation : les instructions et les fichiers de référence sont posés une fois, et l’agent s’en sert à chaque demande. L’horaire relève de la méthode 2, le numéro de messagerie de la méthode 5."
+        ]
       },
       {
         "question": "Leçon 3 — Qu’est-ce qui lance un agent planifié ?",
@@ -89,9 +83,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Un formulaire envoyé." },
           { "key": "C", "text": "Une heure fixe, chaque jour ou chaque semaine." },
           { "key": "D", "text": "Un collègue, à la main." }
-        ],
-        "answer": "C",
-        "explanation": "Le déclencheur de la méthode 2, c’est l’horloge : « chaque lundi à 7 h », par exemple. Même une semaine chargée, le résultat arrive. Un formulaire envoyé déclenche plutôt un workflow (méthode 4), un message de client un agent persistant (méthode 5)."
+        ]
       },
       {
         "question": "Leçon 4 — Vous branchez un agent sur Gmail, l’agenda et Drive. Quelle règle appliquez-vous ?",
@@ -100,9 +92,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "L’accès minimum : seulement ce dont la tâche a besoin." },
           { "key": "C", "text": "Partager vos mots de passe avec l’agent." },
           { "key": "D", "text": "Laisser l’agent envoyer seul tous les e-mails." }
-        ],
-        "answer": "B",
-        "explanation": "Moins l’agent a d’accès, moins une erreur ou un détournement peut faire de dégâts. On lui donne seulement ce que la tâche exige, comme on confie à un livreur la clé du portail, pas celle de la maison. On ne partage jamais ses mots de passe."
+        ]
       },
       {
         "question": "Leçon 5 — Qu’est-ce qui démarre un workflow d’agent dans n8n, comme celui de Fatoumata ?",
@@ -111,9 +101,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Uniquement vous, à la main." },
           { "key": "C", "text": "Le modèle d’IA, quand il le décide." },
           { "key": "D", "text": "Une mise à jour de n8n." }
-        ],
-        "answer": "A",
-        "explanation": "Un workflow de la méthode 4 démarre seul quand un événement arrive : un partenaire remplit le formulaire, et la suite d’étapes s’enchaîne (résumé, classement, ligne dans Google Sheets, brouillon, rappel). L’IA décide de certaines étapes, pas du démarrage."
+        ]
       },
       {
         "question": "Leçon 6 — Sur WhatsApp, que dit l’agent dès son premier message ?",
@@ -122,9 +110,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Qu’il est Ibrahim." },
           { "key": "C", "text": "Qu’il accorde une remise de bienvenue." },
           { "key": "D", "text": "Que le client parle à un assistant automatique." }
-        ],
-        "answer": "D",
-        "explanation": "La transparence est une exigence de la version WhatsApp officielle et une question de confiance : le client doit savoir qu’il parle à un assistant automatique. Se faire passer pour Ibrahim ou promettre une remise serait trompeur."
+        ]
       },
       {
         "question": "Leçon 7 — Avant d’enregistrer une commande ou une remise, que se passe-t-il ?",
@@ -133,9 +119,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Un humain approuve d’abord." },
           { "key": "C", "text": "Le client valide lui-même." },
           { "key": "D", "text": "Rien, c’est automatique." }
-        ],
-        "answer": "B",
-        "explanation": "Tout ce qui engage la boutique passe par une validation humaine : Ibrahim reçoit la demande et approuve ou refuse. Une instruction peut se contourner ; la validation humaine bloque l’action tant que personne n’a dit oui."
+        ]
       },
       {
         "question": "Leçon 8 — Laquelle de ces pièces fait partie du dossier du projet final ?",
@@ -144,9 +128,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Vos mots de passe." },
           { "key": "C", "text": "De vrais noms de clients." },
           { "key": "D", "text": "Un abonnement payant." }
-        ],
-        "answer": "A",
-        "explanation": "Les six pièces sont : la fiche agent, la méthode choisie et pourquoi, des captures, le tableau des dix tests, les garde-fous et le bilan. Des comptes gratuits et des données fictives suffisent ; mots de passe et vrais noms n’ont rien à faire dans un dossier."
+        ]
       },
       {
         "question": "Leçon 8 — Un dossier utilise de vrais noms de bénéficiaires dans ses tests. Quel critère échoue d’abord ?",
@@ -155,9 +137,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Juste." },
           { "key": "C", "text": "Honnête." },
           { "key": "D", "text": "Sûr." }
-        ],
-        "answer": "D",
-        "explanation": "Le critère « sûr » exige des données minimales et uniquement fictives dans les essais. Utiliser de vrais noms expose des personnes qui n’ont rien demandé, même si l’agent est utile et bien choisi."
+        ]
       }
     ],
     "reflection": "À qui, dans votre organisation ou votre activité, présenteriez-vous votre agent, quelle question cette personne vous poserait-elle avant de lui faire confiance, et quelle pièce de votre dossier y répondrait ?",
@@ -243,9 +223,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "The assistant never uses the Internet." },
           { "key": "C", "text": "The agent receives a goal and acts with tools, step by step." },
           { "key": "D", "text": "The agent always costs more." }
-        ],
-        "answer": "C",
-        "explanation": "An assistant answers when you talk to it. An agent receives a goal, uses tools (web search, files, e-mails) and works in a loop: observe, decide, act, check. Writing speed or cost is not what makes the difference."
+        ]
       },
       {
         "question": "Lesson 1 — With the “agent architect” prompt, what does the AI do before proposing the sheet?",
@@ -254,9 +232,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "It creates the agent without asking anything." },
           { "key": "C", "text": "It sends an e-mail to your team." },
           { "key": "D", "text": "It always chooses method 5." }
-        ],
-        "answer": "A",
-        "explanation": "The prompt first asks for three questions, to pin down the need, then the six-section sheet and the simplest method that is enough. The AI designs, you decide: it does not create or send anything on its own."
+        ]
       },
       {
         "question": "Lesson 2 — In a Claude project, a custom GPT or a Gem, what do you set once and for all?",
@@ -265,9 +241,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Instructions and files." },
           { "key": "C", "text": "A WhatsApp number." },
           { "key": "D", "text": "An API key." }
-        ],
-        "answer": "B",
-        "explanation": "Method 1 saves you from re-explaining your context in every conversation: the instructions and reference files are set once, and the agent uses them with every request. A schedule belongs to method 2, a messaging number to method 5."
+        ]
       },
       {
         "question": "Lesson 3 — What starts a scheduled agent?",
@@ -276,9 +250,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "A submitted form." },
           { "key": "C", "text": "A fixed time, every day or every week." },
           { "key": "D", "text": "A colleague, by hand." }
-        ],
-        "answer": "C",
-        "explanation": "The trigger of method 2 is the clock: “every Monday at 7 a.m.”, for example. Even in a busy week, the result arrives. A submitted form rather triggers a workflow (method 4), and a customer's message a persistent agent (method 5)."
+        ]
       },
       {
         "question": "Lesson 4 — You connect an agent to Gmail, the calendar and Drive. Which rule do you apply?",
@@ -287,9 +259,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Minimum access: only what the task needs." },
           { "key": "C", "text": "Share your passwords with the agent." },
           { "key": "D", "text": "Let the agent send all e-mails on its own." }
-        ],
-        "answer": "B",
-        "explanation": "The less access the agent has, the less damage a mistake or a hijack can do. You give it only what the task requires, just as you hand a delivery person the gate key, not the house key. You never share your passwords."
+        ]
       },
       {
         "question": "Lesson 5 — What starts an agent workflow in n8n, like Fatoumata's?",
@@ -298,9 +268,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Only you, by hand." },
           { "key": "C", "text": "The AI model, when it decides to." },
           { "key": "D", "text": "An n8n update." }
-        ],
-        "answer": "A",
-        "explanation": "A method 4 workflow starts on its own when an event occurs: a partner fills in the form, and the chain of steps follows (summary, sorting, a row in Google Sheets, a draft, a reminder). The AI decides some of the steps, not the start."
+        ]
       },
       {
         "question": "Lesson 6 — On WhatsApp, what does the agent say in its very first message?",
@@ -309,9 +277,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "That it is Ibrahim." },
           { "key": "C", "text": "That it grants a welcome discount." },
           { "key": "D", "text": "That the customer is talking to an automated assistant." }
-        ],
-        "answer": "D",
-        "explanation": "Transparency is a requirement of the official WhatsApp version and a matter of trust: the customer must know they are talking to an automated assistant. Pretending to be Ibrahim or promising a discount would be misleading."
+        ]
       },
       {
         "question": "Lesson 7 — Before an order or a discount is recorded, what happens?",
@@ -320,9 +286,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "A human approves first." },
           { "key": "C", "text": "The customer approves it themselves." },
           { "key": "D", "text": "Nothing, it is automatic." }
-        ],
-        "answer": "B",
-        "explanation": "Anything that commits the shop goes through human approval: Ibrahim receives the request and approves or refuses it. An instruction can be bypassed; human approval blocks the action until someone says yes."
+        ]
       },
       {
         "question": "Lesson 8 — Which of these parts belongs in the final project file?",
@@ -331,9 +295,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Your passwords." },
           { "key": "C", "text": "Real customer names." },
           { "key": "D", "text": "A paid subscription." }
-        ],
-        "answer": "A",
-        "explanation": "The six parts are: the agent sheet, the chosen method and why, screenshots, the table of ten tests, the guardrails and the review. Free accounts and fictional data are enough; passwords and real names have no place in a file."
+        ]
       },
       {
         "question": "Lesson 8 — A file uses real beneficiaries' names in its tests. Which criterion fails first?",
@@ -342,9 +304,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Right-sized." },
           { "key": "C", "text": "Honest." },
           { "key": "D", "text": "Safe." }
-        ],
-        "answer": "D",
-        "explanation": "The “safe” criterion requires minimal data and fictional data only in the trials. Using real names exposes people who asked for nothing, even if the agent is useful and well chosen."
+        ]
       }
     ],
     "reflection": "Who, in your organisation or your activity, would you present your agent to, what question would that person ask before trusting it, and which part of your file would answer it?",
@@ -430,9 +390,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Mataimaki ba ya taba amfani da Intanet." },
           { "key": "C", "text": "Agent yana karbar manufa kuma yana aiki da kayan aiki, mataki bayan mataki." },
           { "key": "D", "text": "Agent kullum ya fi tsada." }
-        ],
-        "answer": "C",
-        "explanation": "Mataimaki yana amsawa idan an yi masa magana. Agent yana karbar manufa, yana amfani da kayan aiki (binciken yanar gizo, fayiloli, imel) kuma yana aiki a zagaye: lura, yanke shawara, aiki, dubawa. Saurin rubutu ko tsada ba su ne bambancin ba."
+        ]
       },
       {
         "question": "Darasi 1 — Da umarnin « architecte d’agents » (mai tsara agent), me AI ke yi kafin ta gabatar da takardar bayanin?",
@@ -441,9 +399,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Tana kirkirar agent ba tare da tambayar komai ba." },
           { "key": "C", "text": "Tana aika imel ga kungiyarku." },
           { "key": "D", "text": "Kullum tana zabar hanya ta 5." }
-        ],
-        "answer": "A",
-        "explanation": "Umarnin yana neman tambayoyi uku da farko, don fahimtar bukatar sosai, sannan takardar bayanin mai rubrik shida da mafi saukin hanyar da ta isa. AI tana tsarawa, ku ne ke yanke shawara: ba ta kirkira ko aika komai da kanta."
+        ]
       },
       {
         "question": "Darasi 2 — A cikin projet na Claude, GPT na musamman ko Gem, me ake sa wa sau daya tak?",
@@ -452,9 +408,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Umarni da fayiloli." },
           { "key": "C", "text": "Lambar WhatsApp." },
           { "key": "D", "text": "Makullin API." }
-        ],
-        "answer": "B",
-        "explanation": "Hanya ta 1 tana hana ku sake bayyana mahallinku a kowace tattaunawa: ana sa umarni da fayilolin tunani sau daya, kuma agent yana amfani da su a kowace bukata. Lokacin gudanarwa na hanya ta 2 ne, lambar manhajar sako kuma na hanya ta 5."
+        ]
       },
       {
         "question": "Darasi 3 — Me ke tayar da agent da aka tsara lokacinsa?",
@@ -463,9 +417,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Fom da aka aiko." },
           { "key": "C", "text": "Lokaci kayyadadde, kowace rana ko kowane mako." },
           { "key": "D", "text": "Abokin aiki, da hannu." }
-        ],
-        "answer": "C",
-        "explanation": "Abin da ke tayar da hanya ta 2 shi ne agogo: « kowace Litinin da karfe 7 », misali. Ko a mako mai cike da aiki, sakamakon yana zuwa. Fom da aka aiko yana tayar da workflow (hanya ta 4), sakon kwastoma kuma agent na dindindin (hanya ta 5)."
+        ]
       },
       {
         "question": "Darasi 4 — Kuna hada agent da Gmail, ajanda da Drive. Wace doka kuke bi?",
@@ -474,9 +426,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Mafi karancin damar shiga: abin da aikin ke bukata kawai." },
           { "key": "C", "text": "Raba kalmomin sirrinku da agent." },
           { "key": "D", "text": "Barin agent ya aika dukkan imel da kansa." }
-        ],
-        "answer": "B",
-        "explanation": "Idan agent yana da karancin damar shiga, kuskure ko kwace ba za su iya yin barna mai yawa ba. Ana ba shi abin da aikin ke bukata kawai, kamar yadda ake ba mai kawo kaya makullin kofar gida ta waje, ba na cikin gida ba. Ba a taba raba kalmomin sirri."
+        ]
       },
       {
         "question": "Darasi 5 — Me ke fara workflow na agent a n8n, kamar na Fatoumata?",
@@ -485,9 +435,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ku kadai, da hannu." },
           { "key": "C", "text": "Samfurin AI, idan ya ga dama." },
           { "key": "D", "text": "Sabunta n8n." }
-        ],
-        "answer": "A",
-        "explanation": "Workflow na hanya ta 4 yana farawa da kansa idan wani abu ya faru: abokin hulda ya cike fom, kuma jerin matakai suna biyo baya (takaitawa, rarrabawa, layi a Google Sheets, daftari, tunatarwa). AI tana yanke shawara kan wasu matakai, ba farawar ba."
+        ]
       },
       {
         "question": "Darasi 6 — A WhatsApp, me agent ke fada a sakonsa na farko?",
@@ -496,9 +444,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Cewa shi ne Ibrahim." },
           { "key": "C", "text": "Cewa yana ba da rangwamen maraba." },
           { "key": "D", "text": "Cewa kwastoma yana magana da mataimaki na atomatik." }
-        ],
-        "answer": "D",
-        "explanation": "Bayyana gaskiya bukata ce ta sigar WhatsApp ta hukuma kuma batun amincewa ne: dole kwastoma ya san cewa yana magana da mataimaki na atomatik. Yin kamar shi ne Ibrahim ko alkawarin rangwame zai zama yaudara."
+        ]
       },
       {
         "question": "Darasi 7 — Kafin a rubuta oda ko rangwame, me ke faruwa?",
@@ -507,9 +453,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Dan adam yana amincewa da farko." },
           { "key": "C", "text": "Kwastoma yana amincewa da kansa." },
           { "key": "D", "text": "Babu komai, atomatik ne." }
-        ],
-        "answer": "B",
-        "explanation": "Duk abin da ya shafi shagon yana wucewa ta amincewar dan adam: Ibrahim yana karbar bukatar kuma yana amincewa ko ya ki. Za a iya kauce wa umarni; amincewar dan adam tana toshe aikin har sai wani ya ce i."
+        ]
       },
       {
         "question": "Darasi 8 — Wanne daga cikin wadannan sassa ne ke cikin fayil din aikin karshe?",
@@ -518,9 +462,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Kalmomin sirrinku." },
           { "key": "C", "text": "Sunayen gaske na kwastomomi." },
           { "key": "D", "text": "Biyan kudin rajista." }
-        ],
-        "answer": "A",
-        "explanation": "Sassa shida su ne: takardar bayanin agent, hanyar da aka zaba da dalili, hotunan allo, teburin gwaje-gwaje goma, matakan kariya da kimantawa. Asusun kyauta da bayanan kirkira sun isa; kalmomin sirri da sunayen gaske ba su da wuri a cikin fayil."
+        ]
       },
       {
         "question": "Darasi 8 — Wani fayil yana amfani da sunayen gaske na masu cin gajiya a gwaje-gwajensa. Wane ma’auni ne ya fara kasawa?",
@@ -529,9 +471,7 @@ export const agLesson8: Record<Language, LessonContent> = {
           { "key": "B", "text": "Daidai gwargwado." },
           { "key": "C", "text": "Mai gaskiya." },
           { "key": "D", "text": "Amintacce." }
-        ],
-        "answer": "D",
-        "explanation": "Ma’aunin « amintacce » yana bukatar bayanai kadan da bayanan kirkira kawai a gwaje-gwaje. Amfani da sunayen gaske yana fallasa mutanen da ba su nemi komai ba, ko da agent yana da amfani kuma an zabe shi da kyau."
+        ]
       }
     ],
     "reflection": "Ga wa, a cikin kungiyarku ko sana’arku, za ku gabatar da agent naku, wace tambaya mutumin zai yi muku kafin ya amince da shi, kuma wane bangare na fayil dinku zai amsa ta?",

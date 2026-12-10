@@ -56,9 +56,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Nettoyer d’abord les données en harmonisant l’orthographe des noms de villages" },
           { "key": "C", "text": "Supprimer toutes les lignes de ce village pour éviter les erreurs" },
           { "key": "D", "text": "Demander à l’IA de deviner le bon nom à votre place" }
-        ],
-        "answer": "B",
-        "explanation": "C’est une étape de nettoyage (Leçon 1). Trois orthographes différentes seront comptées comme trois villages distincts, ce qui faussera tous vos indicateurs. Il faut harmoniser les noms avant tout calcul, et garder une copie du fichier brut."
+        ]
       },
       {
         "question": "Vous voulez connaître la satisfaction moyenne par village à partir de 120 réponses. Quel outil est le plus adapté ?",
@@ -67,9 +65,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Écrire un long texte décrivant chaque réponse" },
           { "key": "C", "text": "Un tableau croisé dynamique (pivot) qui regroupe par village et calcule la moyenne" },
           { "key": "D", "text": "Un graphique en barres, sans calcul préalable" }
-        ],
-        "answer": "C",
-        "explanation": "Le tableau croisé dynamique (Leçon 2) regroupe automatiquement les réponses par village et calcule la moyenne pour chacun. C’est l’outil fait pour produire des indicateurs agrégés sans calcul manuel ni risque d’erreur."
+        ]
       },
       {
         "question": "Vous devez refaire le même nettoyage et le même calcul chaque mois sur un fichier CSV exporté. Quel avantage offre Python avec pandas ?",
@@ -78,9 +74,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Il permet de réutiliser les mêmes lignes de code chaque mois, ce qui fait gagner du temps et limite les erreurs" },
           { "key": "C", "text": "Il est indispensable : sans Python, aucune analyse n’est possible" },
           { "key": "D", "text": "Il remplace complètement la nécessité de citer ses sources" }
-        ],
-        "answer": "B",
-        "explanation": "Python avec pandas (Leçon 3) lit un CSV et automatise un traitement répétitif en quelques lignes réutilisables. C’est utile pour les tâches répétées, mais ce n’est pas obligatoire : un tableur suffit pour un petit projet. L’outil ne dispense jamais de vérifier les données ni de citer ses sources."
+        ]
       },
       {
         "question": "Vous voulez comparer le taux de satisfaction entre 6 villages dans votre rapport. Quel type de graphique est le plus clair ?",
@@ -89,9 +83,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Une courbe dans le temps, même sans dimension temporelle" },
           { "key": "C", "text": "Un tableau de 120 lignes avec toutes les réponses brutes" },
           { "key": "D", "text": "Aucun graphique, juste un paragraphe de chiffres" }
-        ],
-        "answer": "A",
-        "explanation": "Pour comparer des catégories (les villages), le graphique en barres est le plus lisible (Leçon 4). La courbe sert aux évolutions dans le temps. Un titre qui exprime le message rend le graphique encore plus utile."
+        ]
       },
       {
         "question": "Seuls 40 bénéficiaires sur 200 ont répondu à votre enquête. Comment traiter cela dans votre rapport ?",
@@ -100,9 +92,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Présenter le résultat comme valable pour les 200 bénéficiaires" },
           { "key": "C", "text": "Annuler l’analyse, car elle ne sert à rien" },
           { "key": "D", "text": "Le signaler clairement comme une limite : le résultat ne représente que les répondants" }
-        ],
-        "answer": "D",
-        "explanation": "Signaler les limites (Leçon 5) renforce la crédibilité au lieu de l’affaiblir. Avec 40 réponses sur 200, le résultat ne représente pas l’ensemble des bénéficiaires. Le dire honnêtement, citer la source et documenter la méthode rendent le rapport vérifiable et digne de confiance."
+        ]
       }
     ],
     "reflection": "Pensez à un jeu de données réel auquel vous avez accès dans votre travail — une enquête, un registre, des ventes, une fréquentation. Quelle question simple et précise pourriez-vous lui poser dès cette semaine ? Quelles seraient les limites de ces données, et quelle première étape allez-vous franchir pour produire votre propre rapport d’une page, clair et vérifiable ?",
@@ -184,9 +174,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Clean the data first by harmonizing the spelling of the village names" },
           { "key": "C", "text": "Delete all rows for this village to avoid errors" },
           { "key": "D", "text": "Ask the AI to guess the right name for you" }
-        ],
-        "answer": "B",
-        "explanation": "This is a cleaning step (Lesson 1). Three different spellings will be counted as three distinct villages, which will distort all your indicators. You must harmonize the names before any calculation, and keep a copy of the raw file."
+        ]
       },
       {
         "question": "You want to know the average satisfaction by village from 120 responses. Which tool is best suited?",
@@ -195,9 +183,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Writing a long text describing each response" },
           { "key": "C", "text": "A pivot table that groups by village and calculates the average" },
           { "key": "D", "text": "A bar chart, without any prior calculation" }
-        ],
-        "answer": "C",
-        "explanation": "The pivot table (Lesson 2) automatically groups the responses by village and calculates the average for each. It is the tool built to produce aggregated indicators without manual calculation or risk of error."
+        ]
       },
       {
         "question": "You must redo the same cleaning and the same calculation every month on an exported CSV file. What advantage does Python with pandas offer?",
@@ -206,9 +192,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "It lets you reuse the same lines of code each month, saving time and limiting errors" },
           { "key": "C", "text": "It is indispensable: without Python, no analysis is possible" },
           { "key": "D", "text": "It completely removes the need to cite your sources" }
-        ],
-        "answer": "B",
-        "explanation": "Python with pandas (Lesson 3) reads a CSV and automates repetitive processing in a few reusable lines. It is useful for repeated tasks, but it is not required: a spreadsheet is enough for a small project. The tool never removes the need to verify the data or cite your sources."
+        ]
       },
       {
         "question": "You want to compare the satisfaction rate across 6 villages in your report. Which type of chart is clearest?",
@@ -217,9 +201,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "A line over time, even without a time dimension" },
           { "key": "C", "text": "A table of 120 rows with all the raw responses" },
           { "key": "D", "text": "No chart, just a paragraph of figures" }
-        ],
-        "answer": "A",
-        "explanation": "To compare categories (the villages), the bar chart is the most readable (Lesson 4). The line chart is for change over time. A title that states the message makes the chart even more useful."
+        ]
       },
       {
         "question": "Only 40 of 200 beneficiaries responded to your survey. How should you handle this in your report?",
@@ -228,9 +210,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Present the result as valid for all 200 beneficiaries" },
           { "key": "C", "text": "Cancel the analysis, because it is useless" },
           { "key": "D", "text": "Flag it clearly as a limitation: the result represents only the respondents" }
-        ],
-        "answer": "D",
-        "explanation": "Flagging limitations (Lesson 5) strengthens credibility instead of weakening it. With 40 responses out of 200, the result does not represent all beneficiaries. Saying so honestly, citing the source and documenting the method make the report verifiable and trustworthy."
+        ]
       }
     ],
     "reflection": "Think of a real dataset you have access to in your work — a survey, a register, sales, attendance. What simple and precise question could you ask of it this very week? What would the limitations of that data be, and what first step will you take to produce your own one-page report, clear and verifiable?",
@@ -312,9 +292,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Ku tsabtace bayanan da farko ta hanyar daidaita rubutun sunayen ƙauyuka" },
           { "key": "C", "text": "Ku share dukkan layukan wannan ƙauye don guje wa kuskure" },
           { "key": "D", "text": "Ku roƙi AI ta kintsa sunan da ya dace a madadinku" }
-        ],
-        "answer": "B",
-        "explanation": "Wannan mataki ne na tsabtacewa (Darasi 1). Rubutu uku daban-daban za a ƙidaya su a matsayin ƙauyuka uku daban-daban, wanda zai gurɓata dukkan alamominku. Dole ne ku daidaita sunayen kafin kowane lissafi, kuma ku ajiye kwafin fayil ɗin ɗanye."
+        ]
       },
       {
         "question": "Kuna son sanin matsakaicin gamsuwa ta ƙauye daga amsoshi 120. Wane kayan aiki ya fi dacewa?",
@@ -323,9 +301,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Rubuta dogon rubutu da ke kwatanta kowace amsa" },
           { "key": "C", "text": "Tebur mai jujjuyawa (pivot) da ke haɗawa ta ƙauye kuma yana lissafin matsakaici" },
           { "key": "D", "text": "Hoton sanduna, ba tare da lissafi na farko ba" }
-        ],
-        "answer": "C",
-        "explanation": "Tebur mai jujjuyawa (Darasi 2) yana haɗa amsoshin ta ƙauye ta atomatik kuma yana lissafin matsakaici ga kowanne. Shi ne kayan aikin da aka yi don samar da alamomi masu taƙaitawa ba tare da lissafi na hannu ko haɗarin kuskure ba."
+        ]
       },
       {
         "question": "Dole ne ku sake yin irin wannan tsabtacewa da irin wannan lissafi kowane wata a kan fayil na CSV da aka fitar. Wane fa'ida Python da pandas ke bayarwa?",
@@ -334,9 +310,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Yana ba da damar sake amfani da irin wannan layukan lambar kowane wata, wanda ke tsuke lokaci kuma yana rage kuskure" },
           { "key": "C", "text": "Tilas ne: ba tare da Python ba, babu wani bincike mai yiwuwa" },
           { "key": "D", "text": "Yana cire bukatar ambaton tushenku gaba ɗaya" }
-        ],
-        "answer": "B",
-        "explanation": "Python da pandas (Darasi 3) yana karanta CSV kuma yana sarrafa aiki mai maimaitawa cikin layuka kaɗan masu sake amfani. Yana da amfani ga ayyuka masu maimaitawa, amma ba tilas ba ne: tebur na bayanai ya isa ga ƙaramin aiki. Kayan aikin ba ya cire bukatar duba bayanan ko ambaton tushenku."
+        ]
       },
       {
         "question": "Kuna son kwatanta yawan gamsuwa tsakanin ƙauyuka 6 a cikin rahotonku. Wane irin hoto ne ya fi bayyana?",
@@ -345,9 +319,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Layi a kan lokaci, ko da babu ma'aunin lokaci" },
           { "key": "C", "text": "Tebur na layuka 120 da dukkan amsoshin ɗanye" },
           { "key": "D", "text": "Babu hoto, sai dai sakin layi na lambobi kawai" }
-        ],
-        "answer": "A",
-        "explanation": "Domin kwatanta nau'uka (ƙauyuka), hoton sanduna shi ne mafi sauƙin karatu (Darasi 4). Layin lanƙwasa yana aiki ga canje-canje a kan lokaci. Take da ke bayyana saƙon yana sanya hoton ya fi amfani."
+        ]
       },
       {
         "question": "Masu amfana 40 ne kawai daga cikin 200 suka amsa binciken ku. Yaya za ku magance wannan a cikin rahotonku?",
@@ -356,9 +328,7 @@ export const daLessonD6: Record<Language, LessonContent> = {
           { "key": "B", "text": "Gabatar da sakamakon a matsayin mai inganci ga dukkan masu amfana 200" },
           { "key": "C", "text": "Soke binciken, domin ba ya amfani" },
           { "key": "D", "text": "Ku nuna shi a bayyane a matsayin iyaka: sakamakon yana wakiltar masu amsa kawai" }
-        ],
-        "answer": "D",
-        "explanation": "Nuna iyakoki (Darasi 5) yana ƙarfafa amincin maimakon raunana shi. Da amsoshi 40 daga cikin 200, sakamakon ba ya wakiltar dukkan masu amfana ba. Faɗin haka da gaskiya, ambaton tushen da rubuta tsarin aiki suna sanya rahoton ya zama tabbatacce kuma abin amincewa."
+        ]
       }
     ],
     "reflection": "Ku yi tunani kan tarin bayanai na gaskiya da kuke da damar samun sa a aikinku — bincike, rajista, tallace-tallace, zuwan mutane. Wace tambaya mai sauƙi kuma bayyananne za ku iya yi masa wannan mako? Waɗanne iyakoki za su kasance ga waɗannan bayanai, kuma wane mataki na farko za ku ɗauka don samar da rahotonku na shafi ɗaya, bayyananne kuma tabbatacce?",

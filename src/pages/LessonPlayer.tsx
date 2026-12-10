@@ -5,6 +5,7 @@ import { StudentNav } from '../layouts/StudentNav';
 import { ProgressBar } from '../components/ProgressBar';
 import { Button } from '../components/Button';
 import { Badge } from '../components/Badge';
+import { FinalAssessmentQuiz } from '../components/FinalAssessmentQuiz';
 import { LessonContent } from '../data/lessonContent';
 import { getAuthoredLesson, hasAuthoredLesson, localizeModule } from '../data/localizedContent';
 import { resolveLessonContent } from '../services/lessonContentRepository';
@@ -430,6 +431,9 @@ export function LessonPlayer() {
   const quizCorrectCount = lesson.quiz.filter(
     (question, index) => quizSubmitted[index] && quizAnswers[index] === question.answer
   ).length;
+  // A quiz shipped without its key is a final assessment, graded by the
+  // server only (FinalAssessmentQuiz); completing it is the server's call.
+  const serverGraded = lesson.quiz.some((question) => !question.answer);
   const quizFinished = quizTotal > 0 && quizAnsweredCount === quizTotal;
   const quizPassed = quizTotal === 0 || (quizFinished && quizCorrectCount / quizTotal >= QUIZ_PASS_RATIO);
   const quizScorePercent = quizTotal > 0 ? Math.round((quizCorrectCount / quizTotal) * 100) : 100;
@@ -449,8 +453,26 @@ export function LessonPlayer() {
   const introUrl = toPlayerUrl(module.introVideo?.[lang] || module.introVideo?.fr);
   const showIntro = Boolean(introUrl) && (introOpen ?? !courseId);
 
+  const issueIfModuleDone = async (nextCompletedIds: string[]) => {
+    if (!user || new Set(nextCompletedIds).size < module.courses.length) return;
+    const certificate = await issueCertificate(user, module.slug);
+    if (certificate) {
+      setIssuedUid(certificate.uid);
+    }
+  };
+
+  const handleFinalAssessmentPassed = () => {
+    // The server already graded and recorded the lesson.
+    const nextCompletedIds = completeCourse(module.slug, course.id, { lang, answers: [], graded: true });
+    void issueIfModuleDone(nextCompletedIds);
+  };
+
   const handleComplete = async () => {
     if (!user) {
+      return;
+    }
+    if (serverGraded) {
+      if (!currentDone) setActiveTab('quiz');
       return;
     }
     if (!quizPassed) {
@@ -465,14 +487,7 @@ export function LessonPlayer() {
       lang,
       answers: lesson.quiz.map((_, index) => quizAnswers[index] ?? ''),
     });
-    const nextCompleted = new Set(nextCompletedIds);
-
-    if (nextCompleted.size >= module.courses.length) {
-      const certificate = await issueCertificate(user, module.slug);
-      if (certificate) {
-        setIssuedUid(certificate.uid);
-      }
-    }
+    await issueIfModuleDone(nextCompletedIds);
   };
 
   const openIntro = () => {
@@ -877,7 +892,18 @@ export function LessonPlayer() {
               </div>
             )}
 
-            {activeTab === 'quiz' && quizQuestion && (
+            {activeTab === 'quiz' && quizQuestion && serverGraded && (
+              <FinalAssessmentQuiz
+                key={quizScopeKey}
+                moduleSlug={module.slug}
+                courseId={course.id}
+                quiz={lesson.quiz}
+                done={currentDone}
+                onPassed={handleFinalAssessmentPassed}
+              />
+            )}
+
+            {activeTab === 'quiz' && quizQuestion && !serverGraded && (
               <div>
                 {!currentDone && (
                   <p
