@@ -33,3 +33,23 @@ export function toPlayerUrl(url: string | null | undefined): string {
   const id = youtubeVideoId(url);
   return id ? `https://www.youtube-nocookie.com/embed/${id}` : '';
 }
+
+type VideoLang = 'fr' | 'en' | 'ha';
+
+/**
+ * Picks the version to play. Most lessons only have a French video: a learner
+ * whose interface is in English or Hausa must still see it, not "coming soon".
+ * The requested language wins when it has a valid video, then French, then
+ * whichever language has one. `lang` is the version actually played.
+ */
+export function pickLessonVideo(
+  video: Partial<Record<VideoLang, string>> | null | undefined,
+  requested: VideoLang
+): { lang: VideoLang; url: string } {
+  const order: VideoLang[] = [requested, 'fr', 'en', 'ha'];
+  for (const lang of order) {
+    const url = toPlayerUrl(video?.[lang]);
+    if (url) return { lang, url };
+  }
+  return { lang: requested, url: '' };
+}

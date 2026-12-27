@@ -1,4 +1,4 @@
-import { toPlayerUrl } from '../lib/videoUrl';
+import { pickLessonVideo, toPlayerUrl } from '../lib/videoUrl';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { StudentNav } from '../layouts/StudentNav';
@@ -445,7 +445,7 @@ export function LessonPlayer() {
   const previousCourse = module.courses[courseIndex - 1];
   const nextCourse = module.courses[courseIndex + 1];
   // Rebuilt from the YouTube id: never pass an admin-supplied string to <iframe src>.
-  const videoUrl = toPlayerUrl(lesson.video[videoLang]);
+  const { lang: playedVideoLang, url: videoUrl } = pickLessonVideo(lesson.video, videoLang);
   const introUrl = toPlayerUrl(module.introVideo?.[lang] || module.introVideo?.fr);
   const showIntro = Boolean(introUrl) && (introOpen ?? !courseId);
 
@@ -751,7 +751,7 @@ export function LessonPlayer() {
                       className="w-full h-full"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                       allowFullScreen
-                      title={`Lecon video - ${videoLang.toUpperCase()}`}
+                      title={`Lecon video - ${playedVideoLang.toUpperCase()}`}
                     />
                   </div>
                 ) : (
@@ -775,7 +775,7 @@ export function LessonPlayer() {
                         key={item.code}
                         onClick={() => setVideoLang(item.code)}
                         className={`px-3 py-1.5 text-meta font-medium rounded-full transition-all ${
-                          videoLang === item.code ? 'bg-blue-500 text-white' : 'text-gray-500 hover:text-gray-700'
+                          playedVideoLang === item.code ? 'bg-blue-500 text-white' : 'text-gray-500 hover:text-gray-700'
                         }`}
                       >
                         {item.label}
