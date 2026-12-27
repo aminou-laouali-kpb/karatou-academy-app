@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { toEmbedUrl, toPlayerUrl, youtubeVideoId } from './videoUrl';
+import { pickLessonVideo, toEmbedUrl, toPlayerUrl, youtubeVideoId } from './videoUrl';
 
 describe('video URL allow-list', () => {
   it('accepts the YouTube forms admins paste', () => {
@@ -24,5 +24,28 @@ describe('video URL allow-list', () => {
       expect(youtubeVideoId(url)).toBeNull();
       expect(toPlayerUrl(url)).toBe('');
     }
+  });
+});
+
+describe('pickLessonVideo', () => {
+  const frOnly = { fr: 'https://www.youtube.com/embed/MRu7-FK2PJg', en: '', ha: '' };
+
+  it('plays the French video when the interface is in English or Hausa', () => {
+    for (const lang of ['en', 'ha'] as const) {
+      expect(pickLessonVideo(frOnly, lang)).toEqual({
+        lang: 'fr',
+        url: 'https://www.youtube-nocookie.com/embed/MRu7-FK2PJg',
+      });
+    }
+  });
+
+  it('keeps the requested language when it has its own video', () => {
+    const all = { ...frOnly, en: 'https://www.youtube.com/embed/BOLBYpEU190' };
+    expect(pickLessonVideo(all, 'en').lang).toBe('en');
+  });
+
+  it('returns no URL when no language has a valid video', () => {
+    expect(pickLessonVideo({ fr: '', en: 'javascript:alert(1)' }, 'en')).toEqual({ lang: 'en', url: '' });
+    expect(pickLessonVideo(undefined, 'fr').url).toBe('');
   });
 });
