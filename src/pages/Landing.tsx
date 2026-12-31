@@ -211,10 +211,12 @@ export function Landing() {
               <p className="text-meta text-gray-500 mt-1">FR · EN · HA</p>
             </div>
           </div>
-          <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-center gap-x-4 gap-y-2 text-center">
+          <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-x-4 gap-y-2 text-center">
             <p className="text-meta text-gray-500">&copy; 2026 Karatou Academy - {t('copyright')}</p>
             <Link to="/privacy" className="text-meta text-gray-400 hover:text-white transition-colors">{t('footerPrivacy')}</Link>
             <Link to="/terms" className="text-meta text-gray-400 hover:text-white transition-colors">{t('footerTerms')}</Link>
+            <Link to="/support" className="text-meta text-gray-400 hover:text-white transition-colors">{t('footerSupport')}</Link>
+            <Link to="/delete-account" className="text-meta text-gray-400 hover:text-white transition-colors">{t('footerDeleteAccount')}</Link>
           </div>
         </div>
       </footer>

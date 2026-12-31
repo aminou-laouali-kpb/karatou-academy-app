@@ -38,6 +38,16 @@ publicDir = "dist"
 from = "/*"
 to = "/index.html"
 
+# Fichier d'association d'Apple (un lien /learn/… ouvre l'app iOS). Il n'a pas
+# d'extension : sans cette règle, l'hébergeur devine son type, et Apple attend du
+# JSON. Syntaxe : docs.replit.com, « Static Deployment Configuration », « Add
+# response headers ». Pris en compte à la publication suivante. Même règle dans
+# public/_headers.
+[[deployment.responseHeaders]]
+path = "/.well-known/apple-app-site-association"
+name = "Content-Type"
+value = "application/json"
+
 [[ports]]
 localPort = 4317
 externalPort = 3003

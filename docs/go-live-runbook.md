@@ -235,6 +235,12 @@ Replit/Supabase, le registrar DNS, ou une décision produit.
    cette adresse est relevée** — c'est l'adresse d'exercice des droits RGPD des
    apprenants. Faire relire la politique de confidentialité et les CGU par un
    conseil (le texte est un modèle, pas un avis juridique).
+   **Ordre de mise en ligne** : la politique et `/delete-account` disent que le nom et
+   l'adresse sont effacés des listes d'organisation, et que la lettre d'information
+   s'arrête, quand un compte est supprimé. C'est la migration
+   `20270101090000_correctifs_avant_publication.sql` qui le fait : l'appliquer
+   **avant** de publier ces pages, seule (`supabase db push` rejouerait des migrations
+   déjà appliquées et lancerait les publications de cours du 5 janvier).
 
 8. **Première organisation partenaire réelle** : la base n'a aucune organisation.
    Créer l'organisation puis son admin depuis `/admin/team` (Edge Function
@@ -527,9 +533,11 @@ gère que `kpbeducation.cloud`.
 
 ### En-têtes de sécurité (ajouté le 22 novembre 2026)
 
-L'hébergement statique Replit ne permet pas, à notre connaissance, de fixer des
-en-têtes HTTP (non vérifié : la documentation Replit n'était pas joignable au
-moment de l'audit). En attendant :
+L'hébergement statique Replit permet de fixer des en-têtes HTTP dans `.replit`,
+avec un bloc `[[deployment.responseHeaders]]` (`path`, `name`, `value`) par
+en-tête (vérifié dans la documentation Replit le 31 décembre 2026). Seul le type
+du fichier d'association d'Apple y est déclaré pour l'instant (section suivante) ;
+les en-têtes de sécurité restent à reporter. En attendant :
 
 - `index.html` porte une CSP partielle en `<meta>` (`object-src`, `base-uri`,
   `form-action`, `frame-src` limité à YouTube) et `Referrer-Policy`. `script-src`
@@ -538,6 +546,47 @@ moment de l'audit). En attendant :
   `/reset-password` dans le cadre d'un autre site (clickjacking).
 - `public/_headers` contient les en-têtes complets (`X-Frame-Options: DENY`,
   `frame-ancestors 'none'`, `nosniff`, `Permissions-Policy`). Il est appliqué tel
-  quel par Netlify et Cloudflare Pages. Si Replit permet des en-têtes de réponse
-  dans `.replit`, y reporter les mêmes valeurs, puis vérifier avec
-  `curl -I https://course.karatou.academy/redeem`.
+  quel par Netlify et Cloudflare Pages. À reporter dans `.replit` avec les mêmes
+  valeurs, puis vérifier avec `curl -I https://course.karatou.academy/redeem`.
+
+### Ouvrir l'app depuis un lien de cours (ajouté le 31 décembre 2026)
+
+Un lien `https://course.karatou.academy/learn/<cours>` ou
+`/learn/<cours>/<leçon>` ouvre l'app mobile si elle est installée. Les autres
+pages (connexion, vérification, confidentialité…) restent dans le navigateur.
+
+**iOS** : `public/.well-known/apple-app-site-association` est en place (équipe
+`DNPB788LKX`, app `academy.karatou.app`). Après une publication :
+
+```bash
+curl -sI https://course.karatou.academy/.well-known/apple-app-site-association
+# attendu : 200, content-type: application/json, sans redirection
+```
+
+`text/html` veut dire que le fichier n'est pas publié : c'est la réécriture SPA
+qui répond. Apple relit le fichier sous 24 h, puis les téléphones environ une fois
+par semaine.
+
+**Android** : il manque `public/.well-known/assetlinks.json`. Il contient
+l'empreinte SHA-256 de la clé avec laquelle Google signe l'app, connue seulement
+après le premier envoi. Play Console → l'app → Protégé avec Play → Protection Play
+Store → Gérer la signature d'application Play → « Clé de signature d'application »
+→ empreinte SHA-256 (pas celle de la clé d'importation). Fichier à créer, avec
+cette empreinte (32 paires séparées par « : ») :
+
+```json
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "academy.karatou.app",
+      "sha256_cert_fingerprints": ["EMPREINTE_SHA-256_DE_LA_PLAY_CONSOLE"]
+    }
+  }
+]
+```
+
+Son extension `.json` suffit pour le type. Publier, puis vérifier avec la même
+commande `curl` et, sur un téléphone, `adb shell pm get-app-links academy.karatou.app`
+(attendu : `course.karatou.academy: verified`).

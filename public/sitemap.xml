@@ -7,4 +7,6 @@
   <url><loc>https://verify.karatou.academy/register</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://verify.karatou.academy/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://verify.karatou.academy/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://verify.karatou.academy/support</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://verify.karatou.academy/delete-account</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

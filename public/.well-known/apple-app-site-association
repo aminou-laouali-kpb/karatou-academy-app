@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["DNPB788LKX.academy.karatou.app"],
+        "components": [
+          {
+            "/": "/learn/*/*/?*",
+            "exclude": true,
+            "comment": "Rien sous /learn/<cours>/<leçon> : l'app ne sait pas l'ouvrir."
+          },
+          {
+            "/": "/learn/?*",
+            "comment": "Un cours (/learn/<cours>) ou une leçon (/learn/<cours>/<leçon>)."
+          }
+        ]
+      }
+    ]
+  }
+}

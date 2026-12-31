@@ -43,6 +43,8 @@ const ForgotPassword = lazyWithRetry(() => import('./pages/ForgotPassword').then
 const ResetPassword = lazyWithRetry(() => import('./pages/ResetPassword').then((m) => ({ default: m.ResetPassword })));
 const PrivacyPolicy = lazyWithRetry(() => import('./pages/Legal').then((m) => ({ default: m.PrivacyPolicy })));
 const TermsOfService = lazyWithRetry(() => import('./pages/Legal').then((m) => ({ default: m.TermsOfService })));
+const DeleteAccount = lazyWithRetry(() => import('./pages/Legal').then((m) => ({ default: m.DeleteAccount })));
+const Support = lazyWithRetry(() => import('./pages/Legal').then((m) => ({ default: m.Support })));
 const VerifyAttestation = lazyWithRetry(() => import('./pages/VerifyAttestation').then((m) => ({ default: m.VerifyAttestation })));
 const Dashboard = lazyWithRetry(() => import('./pages/Dashboard').then((m) => ({ default: m.Dashboard })));
 const LessonPlayer = lazyWithRetry(() => import('./pages/LessonPlayer').then((m) => ({ default: m.LessonPlayer })));
@@ -97,6 +99,8 @@ function App() {
               <Route path="/reset-password" element={<ResetPassword />} />
               <Route path="/privacy" element={<PrivacyPolicy />} />
               <Route path="/terms" element={<TermsOfService />} />
+              <Route path="/delete-account" element={<DeleteAccount />} />
+              <Route path="/support" element={<Support />} />
               <Route path="/redeem" element={<RedeemScholarship />} />
               <Route path="/redeem/:code" element={<RedeemScholarship />} />
               <Route
